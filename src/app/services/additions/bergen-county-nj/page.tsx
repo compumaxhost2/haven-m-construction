@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import HomeAdditionsBergenCountyPage from '../../../../pages/Services/Additions/BergenCounty';
+import HomeAdditionsBergenCountyPage from '../../../../components/ServiceViews/Additions/BergenCounty';
 
 export const metadata: Metadata = {
   title: 'Home Additions & Remodeling Contractor in Bergen County, NJ',

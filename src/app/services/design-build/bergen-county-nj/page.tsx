@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import DesignBuildBergenCountyPage from '../../../../pages/Services/DesignBuild/BergenCounty';
+import DesignBuildBergenCountyPage from '../../../../components/ServiceViews/DesignBuild/BergenCounty';
 
 export const metadata: Metadata = {
   title: 'Design-Build Construction Contractors in Bergen County, NJ',

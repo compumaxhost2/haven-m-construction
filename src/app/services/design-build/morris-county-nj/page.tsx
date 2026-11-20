@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import DesignBuildMorrisCountyPage from '../../../../pages/Services/DesignBuild/MorrisCounty';
+import DesignBuildMorrisCountyPage from '../../../../components/ServiceViews/DesignBuild/MorrisCounty';
 
 export const metadata: Metadata = {
   title: 'Design-Build Construction Services in Morris County, NJ',

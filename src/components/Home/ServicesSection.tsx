@@ -36,7 +36,7 @@ export default function ServicesSection() {
                 </span>
                 <span className="font-mono text-xs text-clay">{service.num}</span>
               </div>
-              <div className="font-display mt-10 text-3xl leading-tight text-forest">{service.title}</div>
+              <h3 className="font-display mt-10 text-3xl leading-tight text-forest">{service.title}</h3>
               <p className="mt-4 text-sm leading-relaxed text-forest-deep">{service.description}</p>
               <div className="pointer-events-none absolute right-6 bottom-6 translate-y-2 text-forest opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
                 →

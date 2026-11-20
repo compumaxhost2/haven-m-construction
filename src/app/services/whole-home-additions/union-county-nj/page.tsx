@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import WholeHomeAdditionsUnionCountyPage from '../../../../pages/Services/WholeHomeAdditions/UnionCounty';
+import WholeHomeAdditionsUnionCountyPage from '../../../../components/ServiceViews/WholeHomeAdditions/UnionCounty';
 
 export const metadata: Metadata = {
   title: 'Whole-Home Additions & Remodeling in Union County, NJ',

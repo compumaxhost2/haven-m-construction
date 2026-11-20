@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import AdditionsPage from '../../../pages/Services/Additions';
+import AdditionsPage from '../../../components/ServiceViews/Additions';
 
 export const metadata: Metadata = {
   title: 'Haven M Construction | Custom Home Additions in Verona, NJ',

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import ValueEngineeringEssexCountyPage from '../../../../pages/Services/ValueEngineering/EssexCounty';
+import ValueEngineeringEssexCountyPage from '../../../../components/ServiceViews/ValueEngineering/EssexCounty';
 
 export const metadata: Metadata = {
   title: 'How Can Value Engineering Improve Construction Projects in Essex County, NJ?',

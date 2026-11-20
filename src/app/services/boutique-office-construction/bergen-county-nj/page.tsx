@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import BergenCountyOfficePage from '../../../../pages/Services/BoutiqueOffice/BergenCounty';
+import BergenCountyOfficePage from '../../../../components/ServiceViews/BoutiqueOffice/BergenCounty';
 
 export const metadata: Metadata = {
   title: 'Boutique Office Design, Construction & Build-Out | Bergen County, NJ',

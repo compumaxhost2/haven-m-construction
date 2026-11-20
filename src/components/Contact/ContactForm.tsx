@@ -2,13 +2,47 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import qrImage from '../../assets/qr.jpeg';
+import { Loader2 } from 'lucide-react';
 
 export default function ContactForm() {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    location: '',
+    message: '',
+  });
+  const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setLoading(true);
+    setErrorMsg('');
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Failed to send inquiry. Please try again.');
+      }
+
+      setSubmitted(true);
+    } catch (err: any) {
+      setErrorMsg(err.message || 'Something went wrong. Please call us directly at 201 264-3506.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -29,23 +63,36 @@ export default function ContactForm() {
           >
             <div className="space-y-4 flex-1 flex flex-col">
               <div className="grid sm:grid-cols-2 gap-3.5">
-                {[
-                  { label: 'Your name', name: 'name', type: 'text', placeholder: 'Ada Lovelace' },
-                  { label: 'Email address', name: 'email', type: 'email', placeholder: 'ada@studio.com' },
-                ].map((f) => (
-                  <div key={f.label}>
-                    <label htmlFor={`cf-${f.name}`} className="text-[10px] uppercase tracking-[0.24em] text-forest/75 font-medium block mb-1">
-                      {f.label}
-                    </label>
-                    <input
-                      id={`cf-${f.name}`}
-                      type={f.type}
-                      placeholder={f.placeholder}
-                      required
-                      className="w-full rounded-full border border-forest/15 bg-linen/60 px-4 py-2.5 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
-                    />
-                  </div>
-                ))}
+                <div>
+                  <label htmlFor="cf-name" className="text-[10px] uppercase tracking-[0.24em] text-forest/75 font-medium block mb-1">
+                    Your name
+                  </label>
+                  <input
+                    id="cf-name"
+                    name="name"
+                    type="text"
+                    required
+                    value={formData.name}
+                    onChange={handleChange}
+                    placeholder="Ada Lovelace"
+                    className="w-full rounded-full border border-forest/15 bg-linen/60 px-4 py-2.5 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="cf-email" className="text-[10px] uppercase tracking-[0.24em] text-forest/75 font-medium block mb-1">
+                    Email address
+                  </label>
+                  <input
+                    id="cf-email"
+                    name="email"
+                    type="email"
+                    required
+                    value={formData.email}
+                    onChange={handleChange}
+                    placeholder="ada@studio.com"
+                    className="w-full rounded-full border border-forest/15 bg-linen/60 px-4 py-2.5 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
+                  />
+                </div>
               </div>
 
               <div>
@@ -54,8 +101,11 @@ export default function ContactForm() {
                 </label>
                 <input
                   id="cf-location"
+                  name="location"
                   type="text"
-                  placeholder="City, state"
+                  value={formData.location}
+                  onChange={handleChange}
+                  placeholder="City, state (e.g. Verona, Montclair, Paramus)"
                   className="w-full rounded-full border border-forest/15 bg-linen/60 px-4 py-2.5 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
                 />
               </div>
@@ -66,18 +116,39 @@ export default function ContactForm() {
                 </label>
                 <textarea
                   id="cf-message"
+                  name="message"
+                  required
+                  value={formData.message}
+                  onChange={handleChange}
                   placeholder="The timeline, the feeling you want, anything that feels important."
                   className="w-full flex-1 resize-none rounded-2xl border border-forest/15 bg-linen/60 p-3.5 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors min-h-[130px]"
                 />
               </div>
+
+              {errorMsg && (
+                <div className="p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-700 text-xs font-medium">
+                  {errorMsg}
+                </div>
+              )}
             </div>
 
             <div className="pt-2 mt-auto">
               <button
                 type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-medium text-linen transition-all hover:bg-forest-deep hover:scale-[1.01] active:scale-[0.99] shadow-sm cursor-pointer"
+                disabled={loading}
+                className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-medium text-linen transition-all hover:bg-forest-deep hover:scale-[1.01] active:scale-[0.99] shadow-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                Send inquiry <span aria-hidden="true">&rarr;</span>
+                {loading ? (
+                  <>
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                    <span>Sending inquiry...</span>
+                  </>
+                ) : (
+                  <>
+                    <span>Send inquiry</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </>
+                )}
               </button>
             </div>
           </form>

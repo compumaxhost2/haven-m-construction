@@ -1,4 +1,4 @@
-import ServicesPage from '../../pages/Services';
+import ServicesPage from '../../components/ServiceViews';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {

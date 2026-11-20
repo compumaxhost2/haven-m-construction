@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import VeterinaryHospitalPassaicCountyPage from '../../../../pages/Services/VeterinaryHospital/PassaicCounty';
+import VeterinaryHospitalPassaicCountyPage from '../../../../components/ServiceViews/VeterinaryHospital/PassaicCounty';
 
 export const metadata: Metadata = {
   title: 'Expert Veterinary Hospital Construction Contractor in Passaic County, NJ | Haven M Construction',

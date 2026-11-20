@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import VeterinaryHospitalMorrisCountyPage from '../../../../pages/Services/VeterinaryHospital/MorrisCounty';
+import VeterinaryHospitalMorrisCountyPage from '../../../../components/ServiceViews/VeterinaryHospital/MorrisCounty';
 
 export const metadata: Metadata = {
   title: 'Veterinary Hospital Construction Contractor in Morris County, NJ | Haven M Construction',

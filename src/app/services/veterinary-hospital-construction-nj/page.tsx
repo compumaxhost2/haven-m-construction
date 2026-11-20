@@ -1,10 +1,9 @@
 import { Metadata } from 'next';
-import VeterinaryHospitalConstructionPage from '../../../pages/Services/VeterinaryHospital';
+import VeterinaryHospitalConstructionPage from '../../../components/ServiceViews/VeterinaryHospital';
 
 export const metadata: Metadata = {
-  title: 'Veterinary Hospital Construction in New Jersey | Haven M Construction',
-  description: 'Veterinary hospital construction in New Jersey for Bergen, Essex, Morris, Union & Passaic counties. Expert North Jersey design-build services.',
-  keywords: 'veterinary hospital construction in New Jersey, veterinary clinic construction NJ, veterinary facility construction NJ, veterinary practice construction NJ, animal hospital construction NJ, veterinary hospital design and construction, veterinary hospital contractors NJ, veterinary construction company NJ, veterinary clinic contractors in New Jersey, veterinary facility design-build NJ, veterinary hospital renovation NJ, veterinary clinic renovation NJ, veterinary construction services North Jersey, veterinary hospital builders North Jersey, veterinary construction contractors North Jersey, veterinary hospital construction Verona NJ, veterinary construction Verona NJ, veterinary hospital construction Bergen County NJ, veterinary hospital construction Essex County NJ, veterinary hospital construction Morris County NJ, veterinary hospital construction Union County NJ, veterinary hospital construction Passaic County NJ',
+  title: 'Veterinary Hospital & Clinic Builders NJ | Haven M Construction',
+  description: 'Turnkey veterinary hospital and clinic construction across New Jersey. Specialized surgical suites, exam rooms, medical-grade HVAC & radiation shielding.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/services/veterinary-hospital-construction-nj',
@@ -13,8 +12,8 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'Veterinary Hospital Construction in New Jersey | Haven M Construction',
-    description: 'Veterinary hospital construction in New Jersey for Bergen, Essex, Morris, Union & Passaic counties. Expert North Jersey design-build services.',
+    title: 'Veterinary Hospital & Clinic Builders NJ | Haven M Construction',
+    description: 'Turnkey veterinary hospital and clinic construction across New Jersey. Specialized surgical suites, exam rooms, medical-grade HVAC & radiation shielding.',
     url: 'https://www.havenmconstruction.com/services/veterinary-hospital-construction-nj',
     siteName: 'Haven M Construction',
     images: [

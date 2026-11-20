@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import DesignBuildPage from '../../../pages/Services/DesignBuild';
+import DesignBuildPage from '../../../components/ServiceViews/DesignBuild';
 
 export const metadata: Metadata = {
   title: 'Design-Build Construction Services in Verona, NJ',

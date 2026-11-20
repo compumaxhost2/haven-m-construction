@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import ValueEngineeringBergenCountyPage from '../../../../pages/Services/ValueEngineering/BergenCounty';
+import ValueEngineeringBergenCountyPage from '../../../../components/ServiceViews/ValueEngineering/BergenCounty';
 
 export const metadata: Metadata = {
   title: 'Construction Value Engineering Services in Bergen County, NJ | Haven M Construction',

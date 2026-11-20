@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import WholeHomeAdditionsBergenCountyPage from '../../../../pages/Services/WholeHomeAdditions/BergenCounty';
+import WholeHomeAdditionsBergenCountyPage from '../../../../components/ServiceViews/WholeHomeAdditions/BergenCounty';
 
 export const metadata: Metadata = {
   title: 'Whole-Home Additions in Bergen County, NJ | Haven M Construction',

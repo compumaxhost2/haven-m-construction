@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import VeterinaryHospitalEssexCountyPage from '../../../../pages/Services/VeterinaryHospital/EssexCounty';
+import VeterinaryHospitalEssexCountyPage from '../../../../components/ServiceViews/VeterinaryHospital/EssexCounty';
 
 export const metadata: Metadata = {
   title: 'Modern Veterinary Hospital Construction in Essex County, NJ | Haven M Construction',

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import MorrisCountyOfficePage from '../../../../pages/Services/BoutiqueOffice/MorrisCounty';
+import MorrisCountyOfficePage from '../../../../components/ServiceViews/BoutiqueOffice/MorrisCounty';
 
 export const metadata: Metadata = {
   title: 'Boutique Office Design, Build-Out & Renovation | Morris County, NJ',

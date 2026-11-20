@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import DesignBuildPassaicCountyPage from '../../../../pages/Services/DesignBuild/PassaicCounty';
+import DesignBuildPassaicCountyPage from '../../../../components/ServiceViews/DesignBuild/PassaicCounty';
 
 export const metadata: Metadata = {
   title: 'Expert Design Build Construction in Passaic County, NJ',

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import PassaicCountyOfficePage from '../../../../pages/Services/BoutiqueOffice/PassaicCounty';
+import PassaicCountyOfficePage from '../../../../components/ServiceViews/BoutiqueOffice/PassaicCounty';
 
 export const metadata: Metadata = {
   title: 'Professional Boutique Office Construction | Passaic County, NJ',

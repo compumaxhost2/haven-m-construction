@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import VeterinaryHospitalBergenCountyPage from '../../../../pages/Services/VeterinaryHospital/BergenCounty';
+import VeterinaryHospitalBergenCountyPage from '../../../../components/ServiceViews/VeterinaryHospital/BergenCounty';
 
 export const metadata: Metadata = {
   title: 'Custom Veterinary Hospital Construction in Bergen County, NJ',

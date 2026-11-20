@@ -2,9 +2,8 @@ import BlogPage from '../../components/Blog';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Construction Blog & Insights in Verona, NJ | Haven M Construction',
-  description: "Explore Haven M Construction's blog for residential and commercial construction insights, home additions, design-build, and project ideas in New Jersey.",
-  keywords: 'construction blog Verona NJ, construction insights New Jersey, residential construction blog NJ, commercial construction blog NJ, home additions Verona NJ, whole-home additions NJ, design-build contractor NJ, construction projects NJ, value engineering NJ, boutique office construction NJ, veterinary hospital construction NJ, construction contractor Verona NJ, general contractor Verona NJ, construction tips New Jersey, construction trends NJ, home renovation insights NJ, construction services Bergen County NJ, construction services Essex County NJ, construction services Morris County NJ, construction services Union County NJ, construction services Passaic County NJ',
+  title: 'Construction Insights & Articles NJ | Haven M Construction',
+  description: 'Explore expert construction insights, luxury home additions, and veterinary clinic design in Northern NJ from Haven M Construction.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/blog',
@@ -13,8 +12,8 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'Construction Blog & Insights in Verona, NJ | Haven M Construction',
-    description: "Explore Haven M Construction's blog for residential and commercial construction insights, home additions, design-build, and project ideas in New Jersey.",
+    title: 'Construction Insights & Articles NJ | Haven M Construction',
+    description: 'Explore expert construction insights, luxury home additions, and veterinary clinic design in Northern NJ from Haven M Construction.',
     url: 'https://www.havenmconstruction.com/blog',
     siteName: 'Haven M Construction',
     images: [

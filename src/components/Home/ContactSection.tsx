@@ -2,15 +2,48 @@
 import { useState, useRef } from 'react';
 import Image from 'next/image';
 import qrImage from '../../assets/qr.jpeg';
+import { Loader2 } from 'lucide-react';
 
 export default function ContactSection() {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    location: '',
+    message: '',
+  });
+  const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const ref = useRef<HTMLElement>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 4000);
+    setLoading(true);
+    setErrorMsg('');
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Failed to send inquiry. Please try again.');
+      }
+
+      setSubmitted(true);
+    } catch (err: any) {
+      setErrorMsg(err.message || 'Something went wrong. Please call us directly at 201 264-3506.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -211,41 +244,84 @@ export default function ContactSection() {
             ) : (
               <div className="flex flex-col h-full justify-between gap-5">
                 <div className="space-y-4 flex-1 flex flex-col">
-                  {[
-                    { label: 'Your name', name: 'name', type: 'text', placeholder: 'Ada Lovelace', required: true },
-                    { label: 'Email', name: 'email', type: 'email', placeholder: 'ada@studio.com', required: true },
-                    { label: 'Project location', name: 'location', type: 'text', placeholder: 'City, state', required: false },
-                  ].map((field) => (
-                    <div key={field.label}>
-                      <label htmlFor={`contact-${field.name}`} className="text-[10px] uppercase tracking-[0.28em] text-forest/75 font-medium block mb-1.5">{field.label}</label>
-                      <input
-                        id={`contact-${field.name}`}
-                        type={field.type}
-                        name={field.name}
-                        required={field.required}
-                        placeholder={field.placeholder}
-                        className="w-full rounded-full border border-forest/15 bg-linen/60 px-5 py-3 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
-                      />
-                    </div>
-                  ))}
+                  <div>
+                    <label htmlFor="contact-name" className="text-[10px] uppercase tracking-[0.28em] text-forest/75 font-medium block mb-1.5">Your name</label>
+                    <input
+                      id="contact-name"
+                      type="text"
+                      name="name"
+                      required
+                      value={formData.name}
+                      onChange={handleChange}
+                      placeholder="Ada Lovelace"
+                      className="w-full rounded-full border border-forest/15 bg-linen/60 px-5 py-3 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
+                    />
+                  </div>
+
+                  <div>
+                    <label htmlFor="contact-email" className="text-[10px] uppercase tracking-[0.28em] text-forest/75 font-medium block mb-1.5">Email</label>
+                    <input
+                      id="contact-email"
+                      type="email"
+                      name="email"
+                      required
+                      value={formData.email}
+                      onChange={handleChange}
+                      placeholder="ada@studio.com"
+                      className="w-full rounded-full border border-forest/15 bg-linen/60 px-5 py-3 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
+                    />
+                  </div>
+
+                  <div>
+                    <label htmlFor="contact-location" className="text-[10px] uppercase tracking-[0.28em] text-forest/75 font-medium block mb-1.5">Project location</label>
+                    <input
+                      id="contact-location"
+                      type="text"
+                      name="location"
+                      value={formData.location}
+                      onChange={handleChange}
+                      placeholder="City, state (e.g. Verona, Montclair, Paramus)"
+                      className="w-full rounded-full border border-forest/15 bg-linen/60 px-5 py-3 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors"
+                    />
+                  </div>
+
                   <div className="flex-1 flex flex-col min-h-[140px]">
                     <label htmlFor="contact-message" className="text-[10px] uppercase tracking-[0.28em] text-forest/75 font-medium block mb-1.5">A few words</label>
                     <textarea
                       id="contact-message"
                       name="message"
                       required
+                      value={formData.message}
+                      onChange={handleChange}
                       placeholder="Tell us about the space, the timeline, the feeling you want."
                       className="w-full flex-1 resize-none rounded-2xl border border-forest/15 bg-linen/60 p-4 text-sm text-forest placeholder:text-forest/40 focus:border-clay focus:outline-none transition-colors min-h-[130px]"
                     />
                   </div>
+
+                  {errorMsg && (
+                    <div className="p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-700 text-xs font-medium">
+                      {errorMsg}
+                    </div>
+                  )}
                 </div>
 
                 <div className="pt-2 mt-auto">
                   <button
                     type="submit"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-forest px-8 py-3.5 text-sm font-medium text-linen transition-all hover:bg-forest-deep hover:scale-[1.01] active:scale-[0.99] cursor-pointer shadow-sm"
+                    disabled={loading}
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-forest px-8 py-3.5 text-sm font-medium text-linen transition-all hover:bg-forest-deep hover:scale-[1.01] active:scale-[0.99] cursor-pointer shadow-sm disabled:opacity-60 disabled:cursor-not-allowed"
                   >
-                    Send inquiry <span aria-hidden="true">&rarr;</span>
+                    {loading ? (
+                      <>
+                        <Loader2 className="h-4 w-4 animate-spin" />
+                        <span>Sending inquiry...</span>
+                      </>
+                    ) : (
+                      <>
+                        <span>Send inquiry</span>
+                        <span aria-hidden="true">&rarr;</span>
+                      </>
+                    )}
                   </button>
                 </div>
               </div>

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import HomeAdditionsMorrisCountyPage from '../../../../pages/Services/Additions/MorrisCounty';
+import HomeAdditionsMorrisCountyPage from '../../../../components/ServiceViews/Additions/MorrisCounty';
 
 export const metadata: Metadata = {
   title: 'Home Addition Contractor & Design-Build Experts in Morris County, NJ',

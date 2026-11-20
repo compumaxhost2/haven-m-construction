@@ -40,7 +40,7 @@ export default function Hero() {
             Est. 2000 · Construction studio
           </div>
 
-          <div className="font-display col-span-12 text-[clamp(2.5rem,9.5vw,10rem)] leading-[0.92] tracking-[-0.03em] text-forest lg:col-span-9">
+          <h1 className="font-display col-span-12 text-[clamp(2.5rem,9.5vw,10rem)] leading-[0.92] tracking-[-0.03em] text-forest lg:col-span-9">
             <div className="overflow-hidden py-2 -my-2">
               <div className="origin-bottom-left flex flex-wrap items-center">
                 <span>Built</span>
@@ -51,7 +51,10 @@ export default function Hero() {
             <div className="overflow-hidden py-2 -my-2">
               <div className="origin-bottom-left">intention.</div>
             </div>
-          </div>
+            <span className="sr-only">
+              Luxury Residential & Commercial Design-Build Contractor in Northern NJ
+            </span>
+          </h1>
 
           <div className="col-span-12 flex flex-col justify-start gap-8 lg:col-span-3 lg:pt-0 lg:gap-20">
             <p className="max-w-xs text-[17px] leading-relaxed text-forest-deep">

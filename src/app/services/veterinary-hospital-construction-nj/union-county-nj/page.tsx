@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import VeterinaryHospitalUnionCountyPage from '../../../../pages/Services/VeterinaryHospital/UnionCounty';
+import VeterinaryHospitalUnionCountyPage from '../../../../components/ServiceViews/VeterinaryHospital/UnionCounty';
 
 export const metadata: Metadata = {
   title: 'Professional Veterinary Hospital Construction Services in Union County, NJ | Haven M Construction',

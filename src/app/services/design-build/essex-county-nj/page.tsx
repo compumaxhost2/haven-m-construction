@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import DesignBuildEssexCountyPage from '../../../../pages/Services/DesignBuild/EssexCounty';
+import DesignBuildEssexCountyPage from '../../../../components/ServiceViews/DesignBuild/EssexCounty';
 
 export const metadata: Metadata = {
   title: 'Design-Build Contractors in Essex County, NJ | Haven M Construction',

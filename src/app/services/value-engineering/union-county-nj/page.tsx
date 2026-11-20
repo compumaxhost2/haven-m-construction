@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import ValueEngineeringUnionCountyPage from '../../../../pages/Services/ValueEngineering/UnionCounty';
+import ValueEngineeringUnionCountyPage from '../../../../components/ServiceViews/ValueEngineering/UnionCounty';
 
 export const metadata: Metadata = {
   title: 'Value Engineering Solutions in Union County, NJ',

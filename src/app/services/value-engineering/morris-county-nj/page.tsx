@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import ValueEngineeringMorrisCountyPage from '../../../../pages/Services/ValueEngineering/MorrisCounty';
+import ValueEngineeringMorrisCountyPage from '../../../../components/ServiceViews/ValueEngineering/MorrisCounty';
 
 export const metadata: Metadata = {
   title: 'How Can Value Engineering Improve Construction Projects in Morris County, NJ?',

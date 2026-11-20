@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import HomeAdditionsPassaicCountyPage from '../../../../pages/Services/Additions/PassaicCounty';
+import HomeAdditionsPassaicCountyPage from '../../../../components/ServiceViews/Additions/PassaicCounty';
 
 export const metadata: Metadata = {
   title: 'Home Additions & Remodeling Contractor in Passaic County, NJ',

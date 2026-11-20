@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import ValueEngineeringPassaicCountyPage from '../../../../pages/Services/ValueEngineering/PassaicCounty';
+import ValueEngineeringPassaicCountyPage from '../../../../components/ServiceViews/ValueEngineering/PassaicCounty';
 
 export const metadata: Metadata = {
   title: 'Value Engineering for Construction Projects in Passaic, NJ',

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import DesignBuildUnionCountyPage from '../../../../pages/Services/DesignBuild/UnionCounty';
+import DesignBuildUnionCountyPage from '../../../../components/ServiceViews/DesignBuild/UnionCounty';
 
 export const metadata: Metadata = {
   title: 'Design-Build Construction Services in Union County, New Jersey',

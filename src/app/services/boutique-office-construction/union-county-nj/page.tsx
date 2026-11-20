@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import UnionCountyOfficePage from '../../../../pages/Services/BoutiqueOffice/UnionCounty';
+import UnionCountyOfficePage from '../../../../components/ServiceViews/BoutiqueOffice/UnionCounty';
 
 export const metadata: Metadata = {
   title: 'Boutique Office Design & Construction Services | Union County, NJ',

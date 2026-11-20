@@ -37,11 +37,11 @@ export default function PracticeSection() {
             01 — Our practice
           </div>
 
-          <h1 className="font-display text-[clamp(2.4rem,2.6vw,5rem)] leading-[0.98] tracking-[-0.02em] text-forest">
+          <h2 className="font-display text-[clamp(2.4rem,2.6vw,5rem)] leading-[0.98] tracking-[-0.02em] text-forest">
             A quieter kind of construction — where{' '}
             <span className="italic text-terracotta">material</span>, light, and use are considered{' '}
             <span className="italic text-teal">together</span>.
-          </h1>
+          </h2>
 
           <div className="mt-14 grid gap-6 sm:grid-cols-2">
             {pillars.map((pillar) => (
@@ -50,7 +50,7 @@ export default function PracticeSection() {
                 className="group relative rounded-2xl border border-forest/10 bg-card p-6 transition-colors hover:border-clay/60"
               >
                 <div className="mb-3 font-mono text-[10px] uppercase tracking-[0.28em] text-clay">{pillar.num}</div>
-                <div className="font-display text-xl text-forest">{pillar.title}</div>
+                <h3 className="font-display text-xl text-forest">{pillar.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-forest-deep">{pillar.description}</p>
               </div>
             ))}

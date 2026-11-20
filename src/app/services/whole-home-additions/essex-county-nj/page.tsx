@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import WholeHomeAdditionsEssexCountyPage from '../../../../pages/Services/WholeHomeAdditions/EssexCounty';
+import WholeHomeAdditionsEssexCountyPage from '../../../../components/ServiceViews/WholeHomeAdditions/EssexCounty';
 
 export const metadata: Metadata = {
   title: 'Whole-Home Additions in Essex County, NJ | Haven M Construction',

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import EssexCountyOfficePage from '../../../../pages/Services/BoutiqueOffice/EssexCounty';
+import EssexCountyOfficePage from '../../../../components/ServiceViews/BoutiqueOffice/EssexCounty';
 
 export const metadata: Metadata = {
   title: 'Boutique Office Construction in Essex County, NJ | Haven M Construction',

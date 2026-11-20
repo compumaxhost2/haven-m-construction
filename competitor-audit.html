@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Haven M Construction - Keywords, Titles & Competitor SEO Audit</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 14mm 16mm 14mm;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1F2937;
+    background: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    font-size: 10pt;
+    line-height: 1.45;
+  }
+
+  .header {
+    border-bottom: 2px solid #1E3A2F;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .brand-title {
+    font-size: 18pt;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #1E3A2F;
+    margin: 0;
+  }
+  .brand-sub {
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: #C26343;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-top: 2px;
+  }
+  .meta-info {
+    text-align: right;
+    font-size: 8.5pt;
+    color: #6B7280;
+  }
+  .meta-info strong {
+    color: #111827;
+  }
+
+  .section-title {
+    font-size: 11.5pt;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-top: 16px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .title-verdict {
+    background: #FEF2F2;
+    color: #991B1B;
+    border-left: 4px solid #DC2626;
+  }
+  .title-comp {
+    background: #F0FDF4;
+    color: #166534;
+    border-left: 4px solid #16A34A;
+  }
+  .title-table {
+    background: #EFF6FF;
+    color: #1E40AF;
+    border-left: 4px solid #2563EB;
+  }
+  .title-blueprint {
+    background: #FFFBEB;
+    color: #92400E;
+    border-left: 4px solid #D97706;
+  }
+
+  /* Cards */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .card {
+    background: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    border-radius: 6px;
+    padding: 9px 11px;
+  }
+  .card-title {
+    font-weight: 700;
+    font-size: 9.5pt;
+    margin-bottom: 3px;
+  }
+  .card-desc {
+    font-size: 8.5pt;
+    color: #4B5563;
+    line-height: 1.35;
+  }
+
+  /* Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.5pt;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border: 1px solid #E5E7EB;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  th {
+    background: #1E3A2F;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 6px 8px;
+    font-weight: 600;
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #E5E7EB;
+    vertical-align: top;
+    line-height: 1.3;
+  }
+  tr:nth-child(even) td {
+    background: #F9FAFB;
+  }
+
+  .badge-tag {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 7.5pt;
+    font-weight: 700;
+  }
+  .badge-danger {
+    background: #FEE2E2;
+    color: #991B1B;
+  }
+  .badge-success {
+    background: #DCFCE7;
+    color: #166534;
+  }
+
+  .rec-box {
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-left: 3px solid #1E3A2F;
+    border-radius: 4px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+  }
+  .rec-label {
+    font-weight: 700;
+    font-size: 8.5pt;
+    color: #1E3A2F;
+    margin-bottom: 3px;
+  }
+  .code-title {
+    font-family: monospace;
+    font-size: 8pt;
+    background: #F3F4F6;
+    padding: 2px 5px;
+    border-radius: 3px;
+    display: block;
+    margin-top: 2px;
+    margin-bottom: 2px;
+  }
+  .char-count {
+    font-size: 7.5pt;
+    color: #059669;
+    font-weight: 600;
+  }
+
+  .footer-bar {
+    margin-top: 14px;
+    padding: 8px 12px;
+    background: #1E3A2F;
+    color: #FFFFFF;
+    border-radius: 5px;
+    font-size: 8pt;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <h1 class="brand-title">Haven M Construction</h1>
+      <div class="brand-sub">Keywords, Title Tags & Competitor Benchmark Report</div>
+    </div>
+    <div class="meta-info">
+      <div><strong>Domain:</strong> havenmconstruction.com</div>
+      <div><strong>Target Market:</strong> Northern New Jersey (Bergen, Morris, Essex)</div>
+      <div><strong>Date:</strong> November 2026</div>
+    </div>
+  </div>
+
+  <div class="section-title title-verdict">
+    <span>🔍</span> Current Audit: Are Your Titles & Descriptions "Perfect"?
+  </div>
+
+  <div class="grid-3">
+    <div class="card" style="border-top: 3px solid #DC2626;">
+      <div class="card-title" style="color: #991B1B;">1. The "Verona, NJ" Trap</div>
+      <div class="card-desc">Your homepage title focuses on Verona, NJ (pop. 14,000). Nobody searches "contractor in Verona". You miss huge search volumes across Northern NJ and Bergen/Morris counties.</div>
+    </div>
+    <div class="card" style="border-top: 3px solid #DC2626;">
+      <div class="card-title" style="color: #991B1B;">2. Question-Style Titles</div>
+      <div class="card-desc">Titles like <em>"How Can Value Engineering Improve Construction...?"</em> (76 chars) read like articles, not commercial services. High-intent searchers want trusted builders, not queries.</div>
+    </div>
+    <div class="card" style="border-top: 3px solid #DC2626;">
+      <div class="card-title" style="color: #991B1B;">3. Outdated Meta Keywords</div>
+      <div class="card-desc">Keywords are stuffed into <code>&lt;meta name="keywords"&gt;</code> which Google ignored since 2009, while critical tags like the <code>&lt;h1&gt;</code> and first 100 body words were left unoptimized.</div>
+    </div>
+  </div>
+
+  <div class="section-title title-comp">
+    <span>🏆</span> The Real Competitor Landscape in New Jersey
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title" style="color: #166534;">Group A: Veterinary & Healthcare Builders</div>
+      <div class="card-desc">
+        • <strong>DiSpirito Construction (Moorestown, NJ):</strong> Specializes directly in animal hospitals, surgical suites, and radiation shielding.<br>
+        • <strong>The Bannett Group (Cherry Hill, NJ):</strong> Commercial design-build regional animal hospital projects.<br>
+        • <strong>Cornerstone Builders Group (Franklin Lakes, NJ):</strong> Medical and healthcare clinic general contractors in Bergen County.
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title" style="color: #166534;">Group B: Luxury Residential Additions</div>
+      <div class="card-desc">
+        • <strong>KraftMaster Renovations (Chatham, NJ):</strong> Award-winning whole-home additions and architectural design-build.<br>
+        • <strong>Distinctive Domain (Warren, NJ):</strong> High-end custom homes and major structural expansions in Morris/Somerset.<br>
+        • <strong>JMC Home Remodeling (Morristown/Roseland, NJ):</strong> Historic and upscale residential renovations.
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title title-table">
+    <span>⚔️</span> Head-to-Head Comparison: Haven M vs. Top NJ Competitors
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 18%;">Audit Element</th>
+        <th style="width: 32%;">Haven M Construction (Current)</th>
+        <th style="width: 32%;">Top Competitors (KraftMaster / DiSpirito)</th>
+        <th style="width: 18%;">Impact Factor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Homepage Title</strong></td>
+        <td><code>Haven M Construction | Design-Build & Construction in Verona, NJ</code> (67 chars)</td>
+        <td><code>Award-winning Home Remodeling NJ | KraftMaster Renovations</code> (60 chars)</td>
+        <td><span class="badge-tag badge-danger">High Penalty</span><br>Limits reach to Verona</td>
+      </tr>
+      <tr>
+        <td><strong>Veterinary Title</strong></td>
+        <td><code>Veterinary Hospital Construction in New Jersey | Haven M Construction</code></td>
+        <td><code>Veterinary Medicine Facilities Construction | DiSpirito Construction</code></td>
+        <td><span class="badge-tag badge-success">Close Match</span><br>Needs "Clinic" keyword</td>
+      </tr>
+      <tr>
+        <td><strong>Homepage &lt;h1&gt;</strong></td>
+        <td><strong>Missing</strong> (Main hero text is in a generic <code>&lt;div&gt;</code>)</td>
+        <td><strong>Present & Keyword-Rich</strong> (e.g., <code>&lt;h1&gt;Design-Build & Remodeling&lt;/h1&gt;</code>)</td>
+        <td><span class="badge-tag badge-danger">Critical</span><br>Loss of #1 ranking weight</td>
+      </tr>
+      <tr>
+        <td><strong>Blog Description</strong></td>
+        <td><code>"Explore Haven M Construction"</code> (28 characters)</td>
+        <td>145–158 characters with direct phone number & consultation CTA</td>
+        <td><span class="badge-tag badge-danger">Poor CTR</span><br>Google ignores &lt;50 chars</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section-title title-blueprint">
+    <span>🎯</span> The Optimized "Perfect" Title & Description Blueprint
+  </div>
+
+  <div class="rec-box">
+    <div class="rec-label">1. Homepage (Core Commercial & Residential Intent)</div>
+    <div class="code-title"><strong>Title:</strong> Luxury Design-Build & Commercial Contractor | Haven M <span class="char-count">(55 chars - Ideal)</span></div>
+    <div class="code-title"><strong>Meta Description:</strong> Premier design-build contractor serving Northern NJ. Specializing in luxury whole-home additions, boutique offices & veterinary hospital construction. Call today. <span class="char-count">(154 chars)</span></div>
+  </div>
+
+  <div class="rec-box">
+    <div class="rec-label">2. Veterinary Hospital & Clinic Landing Page</div>
+    <div class="code-title"><strong>Title:</strong> Veterinary Hospital & Clinic Builders NJ | Haven M Construction <span class="char-count">(59 chars - Ideal)</span></div>
+    <div class="code-title"><strong>Meta Description:</strong> Turnkey veterinary hospital construction and clinical renovations across NJ. Specialized surgical suites, exam rooms, medical-grade HVAC & radiation shielding. <span class="char-count">(155 chars)</span></div>
+  </div>
+
+  <div class="rec-box">
+    <div class="rec-label">3. Whole-Home Additions (County Pages - e.g., Essex / Morris)</div>
+    <div class="code-title"><strong>Title:</strong> Home Addition Contractors Essex County NJ | Haven M <span class="char-count">(50 chars - Ideal)</span></div>
+    <div class="code-title"><strong>Meta Description:</strong> Custom whole-home additions and second-story expansions in Essex County, NJ. Seamless architectural design, luxury finishes, and transparent project management. <span class="char-count">(152 chars)</span></div>
+  </div>
+
+  <div class="rec-box">
+    <div class="rec-label">4. Value Engineering (Fixing the Question Title)</div>
+    <div class="code-title"><strong>Title:</strong> Construction Value Engineering Essex County NJ | Haven M <span class="char-count">(54 chars - Ideal)</span></div>
+    <div class="code-title"><strong>Meta Description:</strong> Optimize your construction budget without sacrificing design quality. Discover professional value engineering solutions for residential & commercial builds. <span class="char-count">(150 chars)</span></div>
+  </div>
+
+  <div class="footer-bar">
+    <strong>Key Rule:</strong> Keep Titles under 60 characters & Descriptions between 140–158 characters with an active Call-to-Action.
+  </div>
+
+</body>
+</html>

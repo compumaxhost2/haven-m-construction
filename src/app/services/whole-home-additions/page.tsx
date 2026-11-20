@@ -1,10 +1,9 @@
 import { Metadata } from 'next';
-import WholeHomeAdditionsPage from '../../../pages/Services/WholeHomeAdditions';
+import WholeHomeAdditionsPage from '../../../components/ServiceViews/WholeHomeAdditions';
 
 export const metadata: Metadata = {
-  title: 'Whole-Home Additions in Verona, NJ | Design-Build Experts',
-  description: 'Planning a whole-home addition in Verona, NJ? Haven M Construction creates thoughtful, functional additions across Bergen, Essex, Morris, Union & Passaic.',
-  keywords: 'whole-home additions in Verona NJ, whole-home addition contractor near me, how much does a whole-home addition cost in New Jersey, who builds whole-home additions in NJ, best whole-home addition contractor near Verona NJ, home addition ideas for New Jersey homes, how to plan a whole-home addition in NJ, whole-home addition design-build contractor NJ, residential addition contractor in Verona NJ, custom home additions in New Jersey, home expansion contractor near me, second-story and home addition contractor NJ, whole-house renovation and addition NJ, residential construction contractor Verona NJ, addition contractor serving Bergen County NJ, addition contractor serving Essex County NJ, addition contractor serving Morris County NJ, addition contractor serving Union County NJ, addition contractor serving Passaic County NJ, design-build home addition contractor NJ, construction company for home additions near Verona NJ',
+  title: 'Whole-Home Additions in NJ | Haven M Construction',
+  description: 'Custom whole-home additions and expansions across Northern NJ. Seamless architectural design, luxury finishes, and transparent project management.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/services/whole-home-additions',
@@ -13,8 +12,8 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'Whole-Home Additions in Verona, NJ | Design-Build Experts',
-    description: 'Planning a whole-home addition in Verona, NJ? Haven M Construction creates thoughtful, functional additions across Bergen, Essex, Morris, Union & Passaic.',
+    title: 'Whole-Home Additions in NJ | Haven M Construction',
+    description: 'Custom whole-home additions and expansions across Northern NJ. Seamless architectural design, luxury finishes, and transparent project management.',
     url: 'https://www.havenmconstruction.com/services/whole-home-additions',
     siteName: 'Haven M Construction',
     images: [

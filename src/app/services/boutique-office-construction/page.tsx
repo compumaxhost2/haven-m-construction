@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import BoutiqueOfficeConstructionPage from '../../../pages/Services/BoutiqueOffice';
+import BoutiqueOfficeConstructionPage from '../../../components/ServiceViews/BoutiqueOffice';
 
 export const metadata: Metadata = {
   title: 'Best Boutique Office Construction Company in North Jersey Counties',

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import HomeAdditionsEssexCountyPage from '../../../../pages/Services/Additions/EssexCounty';
+import HomeAdditionsEssexCountyPage from '../../../../components/ServiceViews/Additions/EssexCounty';
 
 export const metadata: Metadata = {
   title: 'Home Addition & Extension Contractors in Essex County, NJ',

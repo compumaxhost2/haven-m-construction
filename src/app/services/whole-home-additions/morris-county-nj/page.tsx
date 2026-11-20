@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import WholeHomeAdditionsMorrisCountyPage from '../../../../pages/Services/WholeHomeAdditions/MorrisCounty';
+import WholeHomeAdditionsMorrisCountyPage from '../../../../components/ServiceViews/WholeHomeAdditions/MorrisCounty';
 
 export const metadata: Metadata = {
   title: 'Whole-Home Additions in Morris County, NJ | Haven M Construction',

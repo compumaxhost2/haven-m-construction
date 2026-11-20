@@ -2,8 +2,8 @@ import AboutPage from '../../components/About';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Residential & Commercial Construction Services in Verona, NJ | Haven M Construction',
-  description: 'Residential and commercial construction services in Verona, NJ, including additions and design-build, serving Bergen, Essex, Morris, Union & Passaic counties.',
+  title: 'Residential & Commercial Builders NJ | Haven M Construction',
+  description: 'Residential and commercial construction services in NJ, including luxury home additions and design-build across Bergen, Essex, Morris, Union & Passaic counties.',
   keywords: 'residential construction Verona NJ, commercial construction Verona NJ, construction contractor Verona NJ, home additions Verona NJ, whole-home additions NJ, design-build contractor NJ, value engineering NJ, boutique office construction NJ, veterinary hospital construction NJ, construction services Bergen County, construction services Essex County, construction services Morris County, construction services Union County, construction services Passaic County, general contractor Verona NJ',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {

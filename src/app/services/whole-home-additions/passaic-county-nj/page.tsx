@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import WholeHomeAdditionsPassaicCountyPage from '../../../../pages/Services/WholeHomeAdditions/PassaicCounty';
+import WholeHomeAdditionsPassaicCountyPage from '../../../../components/ServiceViews/WholeHomeAdditions/PassaicCounty';
 
 export const metadata: Metadata = {
   title: 'Whole-Home Additions & Remodeling | Passaic County, NJ',

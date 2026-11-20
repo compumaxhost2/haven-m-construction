@@ -29,9 +29,8 @@ import { PageTransition } from '../components/shared/PageTransition';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.havenmconstruction.com'),
-  title: 'Haven M Construction | Design-Build & Construction in Verona, NJ',
-  description: 'Haven M Construction provides residential and commercial design-build services, additions, offices and veterinary hospitals in Verona, NJ.',
-  keywords: 'Haven M Construction, design-build contractor, residential construction, commercial construction, home additions, value engineering, boutique office construction, veterinary hospital construction, Bergen County NJ, Essex County NJ, Morris County NJ, Passaic County NJ, Union County NJ',
+  title: 'Luxury Design-Build & Commercial Contractor | Haven M Construction',
+  description: 'Premier design-build contractor serving Northern NJ. Specializing in luxury whole-home additions, boutique offices & veterinary hospital construction. Call today.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/',
@@ -43,14 +42,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'Haven M Construction | Design-Build & Construction in Verona, NJ',
-    description: 'Haven M Construction provides residential and commercial design-build services, additions, offices and veterinary hospitals in Verona, NJ.',
+    title: 'Luxury Design-Build & Commercial Contractor | Haven M Construction',
+    description: 'Premier design-build contractor serving Northern NJ. Specializing in luxury whole-home additions, boutique offices & veterinary hospital construction. Call today.',
     url: 'https://www.havenmconstruction.com/',
     siteName: 'Haven M Construction',
     images: [
       {
         url: 'https://www.havenmconstruction.com/images/og-image.webp',
-        alt: 'Haven M Construction design-build and construction services in Verona, NJ',
+        alt: 'Haven M Construction luxury design-build and commercial contractor in Northern NJ',
       },
     ],
   },
