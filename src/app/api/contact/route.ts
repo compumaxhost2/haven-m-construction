@@ -32,7 +32,7 @@ export async function POST(req: Request) {
       ? process.env.CONTACT_CC_EMAILS.split(',').map((e) => e.trim())
       : ['wassay@compumaxllc.com'];
 
-    const fromEmail = process.env.CONTACT_FROM_EMAIL || 'Haven M Construction <onboarding@resend.dev>';
+    const fromEmail = process.env.CONTACT_FROM_EMAIL || 'Haven M Construction <contact@havenmconstruction.com>';
 
     const htmlContent = `
       <!DOCTYPE html>
