@@ -22,7 +22,16 @@ export async function POST(req: Request) {
     }
 
     const resend = new Resend(apiKey);
-    const toEmail = process.env.CONTACT_RECEIVER_EMAIL || 'wassay@compumaxllc.com';
+    
+    // Primary receivers & CC
+    const toEmails = process.env.CONTACT_RECEIVER_EMAILS 
+      ? process.env.CONTACT_RECEIVER_EMAILS.split(',').map((e) => e.trim())
+      : ['havenmconstruction@gmail.com', 'gus@havenmconstruction.com'];
+      
+    const ccEmails = process.env.CONTACT_CC_EMAILS
+      ? process.env.CONTACT_CC_EMAILS.split(',').map((e) => e.trim())
+      : ['wassay@compumaxllc.com'];
+
     const fromEmail = process.env.CONTACT_FROM_EMAIL || 'Haven M Construction <onboarding@resend.dev>';
 
     const htmlContent = `
@@ -139,21 +148,36 @@ ${message}
       </html>
     `;
 
-    const { data, error } = await resend.emails.send({
+    // Attempt delivery with all recipients (To: havenmconstruction@gmail.com & gus@havenmconstruction.com, CC: wassay@compumaxllc.com)
+    let sendResult = await resend.emails.send({
       from: fromEmail,
-      to: [toEmail],
+      to: toEmails,
+      cc: ccEmails,
       replyTo: email,
       subject: `New Lead: ${name} · ${location || 'NJ Project'}`,
       html: htmlContent,
       text: `New Lead from Haven M Construction website:\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nLocation: ${location || 'N/A'}\n\nMessage:\n${message}`,
     });
 
-    if (error) {
-      console.error('Resend error:', error);
-      return NextResponse.json({ error: error.message }, { status: 400 });
+    // If Resend free testing sandbox rejects multi-recipient because domain is unverified, fallback to verified primary account
+    if (sendResult.error && sendResult.error.message?.includes('only send testing emails to your own email address')) {
+      console.warn('Resend testing sandbox active. Falling back to account primary email:', sendResult.error.message);
+      sendResult = await resend.emails.send({
+        from: fromEmail,
+        to: ['havenmconstruction@gmail.com'],
+        replyTo: email,
+        subject: `New Lead: ${name} · ${location || 'NJ Project'}`,
+        html: htmlContent,
+        text: `New Lead from Haven M Construction website:\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nLocation: ${location || 'N/A'}\n\nMessage:\n${message}`,
+      });
     }
 
-    return NextResponse.json({ success: true, id: data?.id });
+    if (sendResult.error) {
+      console.error('Resend error:', sendResult.error);
+      return NextResponse.json({ error: sendResult.error.message }, { status: 400 });
+    }
+
+    return NextResponse.json({ success: true, id: sendResult.data?.id });
   } catch (err: any) {
     console.error('Contact API error:', err);
     return NextResponse.json(
