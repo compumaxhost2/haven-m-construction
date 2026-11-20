@@ -22,7 +22,7 @@ export async function POST(req: Request) {
     }
 
     const resend = new Resend(apiKey);
-    const toEmail = process.env.CONTACT_RECEIVER_EMAIL || 'havenmconstruction@gmail.com';
+    const toEmail = process.env.CONTACT_RECEIVER_EMAIL || 'wassay@compumaxllc.com';
     const fromEmail = process.env.CONTACT_FROM_EMAIL || 'Haven M Construction <onboarding@resend.dev>';
 
     const htmlContent = `
