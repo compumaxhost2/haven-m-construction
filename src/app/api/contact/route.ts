@@ -22,12 +22,12 @@ export async function POST(req: Request) {
     }
 
     const resend = new Resend(apiKey);
-    
+
     // Primary receivers & CC
-    const toEmails = process.env.CONTACT_RECEIVER_EMAILS 
+    const toEmails = process.env.CONTACT_RECEIVER_EMAILS
       ? process.env.CONTACT_RECEIVER_EMAILS.split(',').map((e) => e.trim())
-      : ['havenmconstruction@gmail.com', 'gus@havenmconstruction.com'];
-      
+      : ['gus@havenmconstruction.com'];
+
     const ccEmails = process.env.CONTACT_CC_EMAILS
       ? process.env.CONTACT_CC_EMAILS.split(',').map((e) => e.trim())
       : ['wassay@compumaxllc.com'];
