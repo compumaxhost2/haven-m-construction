@@ -2,9 +2,8 @@ import { Metadata } from 'next';
 import ValueEngineeringEssexCountyPage from '../../../../components/ServiceViews/ValueEngineering/EssexCounty';
 
 export const metadata: Metadata = {
-  title: 'How Can Value Engineering Improve Construction Projects in Essex County, NJ?',
-  description: 'Discover how value engineering can improve construction projects in Essex County, NJ by optimizing costs, materials, design, quality, and project performance.',
-  keywords: 'Who provides construction value engineering services in Essex County NJ, where can I find value engineering consultants in Essex County NJ, how can value engineering reduce construction costs in Essex County NJ, what does a value engineering consultant do in Essex County NJ, who can help evaluate construction design and material alternatives in Essex County NJ, best construction value engineering services in Essex County NJ, value engineering consultants near me in Essex County NJ, how can I optimize my construction project budget in Essex County NJ, who can help improve project value without sacrificing quality in Essex County NJ, professional construction cost optimization services in Essex County NJ, what are the benefits of value engineering for construction projects in Essex County NJ, who evaluates construction materials and design options in Essex County NJ, value engineering for commercial construction projects in Essex County NJ, value engineering for residential construction projects in Essex County NJ, expert value engineering services for construction projects in Essex County NJ',
+  title: 'Value Engineering in Essex County, NJ | Haven M Construction',
+  description: 'Discover professional value engineering in Essex County, NJ by Haven M Construction. Optimize costs, materials, design, quality, and project performance.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/value-engineering-essex-county-nj',
@@ -13,8 +12,8 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'How Can Value Engineering Improve Construction Projects in Essex County, NJ?',
-    description: 'Discover how value engineering can improve construction projects in Essex County, NJ by optimizing costs, materials, design, quality, and project performance.',
+    title: 'Value Engineering in Essex County, NJ | Haven M Construction',
+    description: 'Discover professional value engineering in Essex County, NJ by Haven M Construction. Optimize costs, materials, design, quality, and project performance.',
     url: 'https://www.havenmconstruction.com/value-engineering-essex-county-nj',
     siteName: 'Haven M Construction',
     images: [
@@ -26,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How Can Value Engineering Improve Construction Projects in Essex County, NJ?',
-    description: 'Discover how value engineering can improve construction projects in Essex County, NJ by optimizing costs, materials, design, quality, and project performance.',
+    title: 'Value Engineering in Essex County, NJ | Haven M Construction',
+    description: 'Discover professional value engineering in Essex County, NJ by Haven M Construction. Optimize costs, materials, design, quality, and project performance.',
     images: ['https://www.havenmconstruction.com/images/value-engineering-essex-county-nj.webp'],
   },
 };
@@ -40,7 +39,7 @@ export default function Page() {
         "@type": "WebPage",
         "@id": "https://www.havenmconstruction.com/value-engineering-essex-county-nj#webpage",
         "url": "https://www.havenmconstruction.com/value-engineering-essex-county-nj",
-        "name": "How Can Value Engineering Improve Construction Projects in Essex County, NJ?",
+        "name": "Value Engineering in Essex County, NJ | Haven M Construction",
         "description": "Learn how value engineering can improve construction projects in Essex County, NJ through smarter design decisions, material selection, cost control, and project planning.",
         "isPartOf": {
           "@type": "WebSite",
@@ -92,7 +91,7 @@ export default function Page() {
       {
         "@type": "Article",
         "@id": "https://www.havenmconstruction.com/value-engineering-essex-county-nj#article",
-        "headline": "How Can Value Engineering Improve Construction Projects in Essex County, NJ?",
+        "headline": "Value Engineering in Essex County, NJ | Haven M Construction",
         "description": "An overview of how value engineering can help construction projects improve cost efficiency, functionality, material selection, and long-term performance.",
         "mainEntityOfPage": {
           "@id": "https://www.havenmconstruction.com/value-engineering-essex-county-nj#webpage"
