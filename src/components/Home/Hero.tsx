@@ -37,7 +37,7 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive">
             <span className="inline-block h-px w-10 bg-olive/60" />
-            Est. 2000 · Construction studio
+            Est. 2000 · Veterinary &amp; Design-Build Studio
           </div>
 
           <h1 className="font-display col-span-12 text-[clamp(2.5rem,9.5vw,10rem)] leading-[0.92] tracking-[-0.03em] text-forest lg:col-span-9">
@@ -52,14 +52,13 @@ export default function Hero() {
               <div className="origin-bottom-left">intention.</div>
             </div>
             <span className="sr-only">
-              Luxury Residential & Commercial Design-Build Contractor in Northern NJ
+              Veterinary Hospital Construction &amp; Design-Build Contractor in Northern NJ
             </span>
           </h1>
 
           <div className="col-span-12 flex flex-col justify-start gap-8 lg:col-span-3 lg:pt-0 lg:gap-20">
             <p className="max-w-xs text-[17px] leading-relaxed text-forest-deep">
-              Haven M Construction designs and builds refined <span className="italic text-terracotta">residential and commercial</span> spaces
-              where craft is quiet and material speaks.
+              Haven M Construction specializes in <span className="italic text-terracotta">veterinary hospitals</span>, medical clinics, and bespoke residential design-build across Northern New Jersey.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-medium text-linen transition-transform hover:scale-[1.03] active:scale-[0.97]">
