@@ -105,7 +105,7 @@ const jsonLd = {
   "sameAs": [
     "https://www.instagram.com/havenmconstruction/",
     "https://www.facebook.com/profile.php?id=61592782718700",
-    "https://x.com/HavenMconst",
+    "https://www.yelp.com/biz/haven-m-construction-verona",
     "https://www.tiktok.com/@havenmconstruction?lang=en"
   ],
   "areaServed": [
