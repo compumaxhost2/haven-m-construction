@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import HomePage from '../components/Home';
 
 export const metadata: Metadata = {
-  title: 'Veterinary Hospital & Design-Build NJ | Haven M Construction',
-  description: 'Leading NJ veterinary hospital & animal clinic builder. Also specializing in luxury design-build, whole-home additions & boutique offices. Call today.',
+  title: 'Veterinary Construction & Design-Build NJ | Haven M',
+  description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices. Call Haven M.',
   alternates: {
     canonical: 'https://www.havenmconstruction.com/',
   },
   openGraph: {
-    title: 'Veterinary Hospital & Design-Build NJ | Haven M Construction',
-    description: 'Leading NJ veterinary hospital & animal clinic builder. Also specializing in luxury design-build, whole-home additions & boutique offices.',
+    title: 'Veterinary Construction & Design-Build NJ | Haven M',
+    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices.',
     url: 'https://www.havenmconstruction.com/',
     siteName: 'Haven M Construction',
     images: [
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Veterinary Hospital & Design-Build NJ | Haven M Construction',
-    description: 'Leading NJ veterinary hospital & animal clinic builder. Also specializing in luxury design-build, whole-home additions & boutique offices.',
+    title: 'Veterinary Construction & Design-Build NJ | Haven M',
+    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices.',
     images: ['https://www.havenmconstruction.com/images/og-image.webp'],
   },
 };

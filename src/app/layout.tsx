@@ -29,8 +29,8 @@ import { PageTransition } from '../components/shared/PageTransition';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.havenmconstruction.com'),
-  title: 'Veterinary Hospital & Design-Build NJ | Haven M Construction',
-  description: 'Leading NJ veterinary hospital & animal clinic builder. Also specializing in luxury design-build, whole-home additions & boutique offices. Call today.',
+  title: 'Veterinary Construction & Design-Build NJ | Haven M',
+  description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices. Call Haven M.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/',
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'Veterinary Hospital & Design-Build NJ | Haven M Construction',
-    description: 'Leading NJ veterinary hospital & animal clinic builder. Also specializing in luxury design-build, whole-home additions & boutique offices. Call today.',
+    title: 'Veterinary Construction & Design-Build NJ | Haven M',
+    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices. Call Haven M.',
     url: 'https://www.havenmconstruction.com/',
     siteName: 'Haven M Construction',
     images: [
@@ -55,8 +55,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Veterinary Hospital & Design-Build NJ | Haven M Construction',
-    description: 'Leading NJ veterinary hospital & animal clinic builder. Also specializing in luxury design-build, whole-home additions & boutique offices.',
+    title: 'Veterinary Construction & Design-Build NJ | Haven M',
+    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices.',
     images: ['https://www.havenmconstruction.com/images/og-image.webp'],
   },
 };
@@ -218,6 +218,39 @@ const jsonLd = {
           "@id": "https://www.havenmconstruction.com/#organization"
         }
       }
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "4",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Tyler John Montanye" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "This company is truly amazing. They help construct and build the hospital I work in. The building is beautiful and the construction is impeccable. The tile selection we were offered were simply elegant. I recommend this company to any and everyone!"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Phyllis Calianese" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "I cannot say enough great things about Gus and Haven Construction! As a Realtor, I have confidently recommended Gus to many of my clients, and I have also personally used him for projects of my own. His estimates are always fair and consistent. Five stars all the way!"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Janet Merrill" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "I used Haven M construction to gut and renovate a bathroom in my condo. They did such a great job that I further hired them to renovate both my kitchen and master bathroom. I am more than pleased to recommend Gus and Haven M."
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Michelle Gilbert" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Gus and his crew remodeled our master bathroom and we couldn’t be happier with the results! They are professional, friendly and leave no mess behind. We would definitely recommend using them for your home projects!"
     }
   ]
 };

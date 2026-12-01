@@ -2,8 +2,8 @@ import BlogPage from '../../components/Blog';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Construction Insights & Articles NJ | Haven M Construction',
-  description: 'Explore expert construction insights, luxury home additions, and veterinary clinic design in Northern NJ from Haven M Construction.',
+  title: 'Veterinary & Construction Insights NJ | Haven M',
+  description: 'Read expert guides on veterinary hospital construction, medical build-outs, luxury home additions & value engineering across Northern NJ by Haven M.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/blog',
@@ -12,21 +12,21 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'Construction Insights & Articles NJ | Haven M Construction',
-    description: 'Explore expert construction insights, luxury home additions, and veterinary clinic design in Northern NJ from Haven M Construction.',
+    title: 'Veterinary & Construction Insights NJ | Haven M',
+    description: 'Read expert guides on veterinary hospital construction, medical build-outs, luxury home additions & value engineering across Northern NJ by Haven M.',
     url: 'https://www.havenmconstruction.com/blog',
     siteName: 'Haven M Construction',
     images: [
       {
         url: 'https://www.havenmconstruction.com/images/og-image.webp',
-        alt: 'Haven M Construction construction blog and insights in Verona, NJ',
+        alt: 'Haven M Construction veterinary hospital and construction insights in Northern NJ',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Construction Blog & Insights in Verona, NJ | Haven M Construction',
-    description: "Explore Haven M Construction's blog for residential and commercial construction insights, home additions, design-build, and project ideas in New Jersey.",
+    title: 'Veterinary & Construction Insights NJ | Haven M',
+    description: 'Read expert guides on veterinary hospital construction, medical build-outs, luxury home additions & value engineering across Northern NJ by Haven M.',
     images: ['https://www.havenmconstruction.com/images/og-image.webp'],
   },
 };
@@ -72,8 +72,8 @@ export default function Page() {
         "@type": "Blog",
         "@id": "https://www.havenmconstruction.com/blog#blog",
         "url": "https://www.havenmconstruction.com/blog",
-        "name": "Construction Blog & Insights in Verona, NJ | Haven M Construction",
-        "description": "Construction insights, home addition ideas, design-build guidance, project information, and commercial construction topics from Haven M Construction in New Jersey.",
+        "name": "Veterinary & Construction Insights NJ | Haven M",
+        "description": "Read expert guides on veterinary hospital construction, medical build-outs, luxury home additions and value engineering across Northern NJ by Haven M.",
         "publisher": {
           "@id": "https://www.havenmconstruction.com/#organization"
         },
@@ -86,8 +86,8 @@ export default function Page() {
         "@type": "WebPage",
         "@id": "https://www.havenmconstruction.com/blog#webpage",
         "url": "https://www.havenmconstruction.com/blog",
-        "name": "Construction Blog & Insights in Verona, NJ | Haven M Construction",
-        "description": "Explore construction insights, home additions, design-build, commercial construction, and project ideas from Haven M Construction in New Jersey.",
+        "name": "Veterinary & Construction Insights NJ | Haven M",
+        "description": "Read expert guides on veterinary hospital construction, medical build-outs, luxury home additions and value engineering across Northern NJ by Haven M.",
         "isPartOf": {
           "@id": "https://www.havenmconstruction.com/#website"
         },

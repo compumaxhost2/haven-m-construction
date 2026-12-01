@@ -24,6 +24,7 @@ export default function ShowcaseHeader({ categories, filter, setFilter }: Showca
             A portfolio measured in{" "}
             <span className="italic text-clay">rooms</span>,<br />
             not square feet.
+            <span className="sr-only"> — Veterinary Hospital &amp; Luxury Construction Portfolio in Northern NJ</span>
           </h1>
           <p className="text-lg sm:text-xl text-forest/70 font-light max-w-2xl leading-relaxed">
             <b>Recent projects demonstrating our commitment to craft, material, and purposeful design across all our practices.</b>

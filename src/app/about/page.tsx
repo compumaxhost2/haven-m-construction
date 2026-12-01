@@ -2,9 +2,8 @@ import AboutPage from '../../components/About';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Residential & Commercial Builders NJ | Haven M Construction',
-  description: 'Residential and commercial construction services in NJ, including luxury home additions and design-build across Bergen, Essex, Morris, Union & Passaic counties.',
-  keywords: 'residential construction Verona NJ, commercial construction Verona NJ, construction contractor Verona NJ, home additions Verona NJ, whole-home additions NJ, design-build contractor NJ, value engineering NJ, boutique office construction NJ, veterinary hospital construction NJ, construction services Bergen County, construction services Essex County, construction services Morris County, construction services Union County, construction services Passaic County, general contractor Verona NJ',
+  title: 'About Haven M | Veterinary & Design-Build Contractor NJ',
+  description: 'Haven M Construction is a Northern NJ design-build contractor specializing in veterinary hospitals, medical clinics, and custom home additions.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/about',
@@ -13,21 +12,21 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'Residential & Commercial Construction Services in Verona, NJ | Haven M Construction',
-    description: 'Residential and commercial construction services in Verona, NJ, including additions and design-build, serving Bergen, Essex, Morris, Union & Passaic counties.',
+    title: 'About Haven M | Veterinary & Design-Build Contractor NJ',
+    description: 'Haven M Construction is a Northern NJ design-build contractor specializing in veterinary hospitals, medical clinics, and custom home additions.',
     url: 'https://www.havenmconstruction.com/about',
     siteName: 'Haven M Construction',
     images: [
       {
         url: 'https://www.havenmconstruction.com/images/og-image.webp',
-        alt: 'Haven M Construction residential and commercial construction services in Verona, NJ',
+        alt: 'Haven M Construction veterinary hospital and design-build services in Northern NJ',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Residential & Commercial Construction Services in Verona, NJ | Haven M Construction',
-    description: 'Residential and commercial construction services in Verona, NJ, including additions and design-build, serving Bergen, Essex, Morris, Union & Passaic counties.',
+    title: 'About Haven M | Veterinary & Design-Build Contractor NJ',
+    description: 'Haven M Construction is a Northern NJ design-build contractor specializing in veterinary hospitals, medical clinics, and custom home additions.',
     images: ['https://www.havenmconstruction.com/images/og-image.webp'],
   },
 };
@@ -73,8 +72,8 @@ export default function Page() {
         "@type": "WebPage",
         "@id": "https://www.havenmconstruction.com/about#webpage",
         "url": "https://www.havenmconstruction.com/about",
-        "name": "Residential & Commercial Construction Services in Verona, NJ | Haven M Construction",
-        "description": "Residential and commercial construction services in Verona, NJ, including additions and design-build, serving Bergen, Essex, Morris, Union and Passaic counties.",
+        "name": "About Haven M | Veterinary & Design-Build Contractor NJ",
+        "description": "Haven M Construction is a Northern NJ design-build contractor specializing in veterinary hospitals, medical clinics, and custom home additions.",
         "isPartOf": {
           "@id": "https://www.havenmconstruction.com/#website"
         },

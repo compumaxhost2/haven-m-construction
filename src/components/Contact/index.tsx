@@ -28,6 +28,7 @@ export default function ContactPage() {
             Tell us about<br />
             <span className="whitespace-nowrap">the <span className="italic text-terracotta">project</span> you&apos;re</span><br />
             imagining.
+            <span className="sr-only"> — Contact Haven M Construction in Northern NJ</span>
           </h1>
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-forest-deep">
             We take on a small number of new projects each season. Share a few details and we'll reply personally within two business days.

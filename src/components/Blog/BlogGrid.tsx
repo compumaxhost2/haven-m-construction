@@ -17,6 +17,7 @@ export default function BlogGrid({ setSelectedPostId }: BlogGridProps) {
         </div>
         <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-forest leading-tight">
           Our Latest Insights & Articles
+          <span className="sr-only"> — Veterinary Hospital &amp; Construction Guides for Northern NJ</span>
         </h1>
         <p className="mt-3 text-sm sm:text-base text-forest-deep/70 max-w-xl leading-relaxed">
           Explore our latest articles on custom home building, architectural design, and 2026 homebuilding trends across Northern New Jersey.

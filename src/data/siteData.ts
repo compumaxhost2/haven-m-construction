@@ -91,22 +91,36 @@ export const services = [
 
 export const testimonials = [
   {
-    quote: 'They treated our 1920s house like an heirloom. Every detail was drawn twice and built once.',
-    author: 'Elena & Marcus D.',
-    role: 'Homeowners · Bronxville',
-    dark: false,
-  },
-  {
-    quote: 'Our clinic opened a week early and under budget. Our staff and animals both feel calmer in it.',
-    author: 'Dr. Priya Anand',
-    role: 'Little Fern Animal Hospital',
+    quote: 'This company is truly amazing. They help construct and build the hospital I work in. The building is beautiful and the construction is impeccable. The tile selection we were offered were simply elegant. I recommend this company to any and everyone!',
+    author: 'Tyler John Montanye',
+    role: 'Local Guide · Google Review',
+    rating: 5,
+    url: 'https://www.google.com/maps/contrib/103126262480315572648/reviews?hl=en-GB',
     dark: true,
   },
   {
-    quote: 'The most transparent contractor I have hired in twenty years of practice.',
-    author: 'James Whitaker, AIA',
-    role: 'Architect · Manhattan',
+    quote: 'I cannot say enough great things about Gus and Haven Construction! As a Realtor, I have confidently recommended Gus to many of my clients, and I have also personally used him for projects of my own. He is truly a man of his word, and that is something I value tremendously. His estimates are always fair and consistent. What he quotes is what you pay. There are never unexpected surprises, hidden cost, or last-minute price increases. His crew is excellent, and Gus makes it a point to regularly check in on his jobs to ensure everything is being done properly, and that the end result meets his standards. Gus is honest, trustworthy, hard-working, and genuinely cares about the quality of his work and the satisfaction of his clients. He is someone I know I can always count on, and I wouldn’t think twice about recommending him. I have used him personally and continue to recommend him to my clients without hesitation. If you are looking for a contract, you can trust, Gus and Haven Construction are the ones to call! I Highly recommend Haven Construction and Gus! Five stars all the way!',
+    author: 'Phyllis Calianese',
+    role: 'Local Guide · Google Review',
+    rating: 5,
+    url: 'https://www.google.com/maps/contrib/102168838517256605955/reviews?hl=en-GB',
     dark: false,
+  },
+  {
+    quote: 'I used Haven M construction to gut and renovate a bathroom in my condo. They did such a great job that I further hired them to renovate both my kitchen and master bathroom. I also added another job with them which was tile work in my hallway and replacing tile on my balcony. I can’t say enough about Gus and his men and all their great work. I am more than pleased to recommend Gus and Haven M.',
+    author: 'Janet Merrill',
+    role: 'Verified Client · Google Review',
+    rating: 5,
+    url: 'https://www.google.com/maps/contrib/104903258704071487621/reviews?hl=en-GB',
+    dark: false,
+  },
+  {
+    quote: 'Gus and his crew remodeled our master bathroom and we couldn’t be happier with the results! They are professional, friendly and leave no mess behind. We would definitely recommend using them for your home projects!',
+    author: 'Michelle Gilbert',
+    role: 'Local Guide · Google Review',
+    rating: 5,
+    url: 'https://www.google.com/maps/contrib/118053308992414221531/reviews?hl=en-GB',
+    dark: true,
   },
 ];
 
