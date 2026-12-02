@@ -20,8 +20,8 @@ export default function AboutHero() {
         <div className="pointer-events-none absolute -top-48 -left-48 h-[650px] w-[650px] rounded-full bg-gradient-to-br from-[#e58a5b] to-[#f3cbab] opacity-55 blur-[130px]" />
         <div className="pointer-events-none absolute -top-48 -right-48 h-[650px] w-[650px] rounded-full bg-gradient-to-bl from-[#9dbd90] to-[#c7e3bb] opacity-50 blur-[130px]" />
         <div className="grid-bg pointer-events-none absolute inset-0 opacity-[0.12] mix-blend-multiply" />
-        
-        <motion.div 
+
+        <motion.div
           className="relative z-10 mx-auto max-w-7xl px-4 sm:px-8"
           variants={staggerContainer}
           initial="hidden"
@@ -40,7 +40,7 @@ export default function AboutHero() {
                 Haven M Construction was founded in 2000 to blur the line between design and construction. We believe that when architects and craftspeople work as one, the spaces they create become timeless. We are a unified studio of 42 artisans based in Verona, New Jersey.
               </motion.p>
             </div>
-            
+
             <motion.div variants={scaleIn} className="lg:col-span-6">
               <figure className="relative aspect-[4/3] overflow-hidden rounded-[24px] shadow-2xl shadow-forest/10">
                 <div className="absolute inset-0 bg-forest/5 z-10 pointer-events-none mix-blend-multiply" />
