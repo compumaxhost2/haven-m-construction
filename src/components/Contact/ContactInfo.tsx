@@ -1,9 +1,10 @@
 "use client";
 import { MapPin, Mail, Phone, Clock } from 'lucide-react';
+import ProtectedEmail from '../shared/ProtectedEmail';
 
 const contactInfo = [
   { icon: MapPin, label: 'Studio', value: 'Verona, NJ 07044', sub: 'By appointment only' },
-  { icon: Mail, label: 'Email', value: 'gus@havenmconstruction.com', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=gus@havenmconstruction.com', sub: 'We reply within 2 business days' },
+  { icon: Mail, label: 'Email', value: 'Email Us', href: '__PROTECTED_EMAIL__', sub: 'We reply within 2 business days' },
   { icon: Phone, label: 'Phone', value: '201 264-3506', href: 'tel:+12012643506' },
   { icon: Clock, label: 'Season', value: 'Now booking for 2026', sub: 'Limited availability' },
 ];
@@ -15,7 +16,21 @@ export default function ContactInfo() {
       <div className="rounded-[24px] border border-forest/15 bg-white/70 backdrop-blur-sm p-6 sm:p-7 shadow-[0_8px_30px_rgba(35,53,40,0.04)] space-y-4">
         {contactInfo.map(({ icon: Icon, label, value, sub, href }) => (
           <div key={label} className="flex items-center gap-3.5 group">
-            {href ? (
+            {href === '__PROTECTED_EMAIL__' ? (
+              <ProtectedEmail>
+                {(email, protectedHref) => (
+                  <a
+                    href={protectedHref}
+                    target={email ? '_blank' : undefined}
+                    rel={email ? 'noopener noreferrer' : undefined}
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-forest/5 border border-forest/10 group-hover:bg-forest transition-colors duration-300"
+                    title="Connect via Email"
+                  >
+                    <Icon size={16} className="text-clay group-hover:text-linen transition-colors duration-300" />
+                  </a>
+                )}
+              </ProtectedEmail>
+            ) : href ? (
               <a
                 href={href}
                 target={href.startsWith('http') ? '_blank' : undefined}
@@ -32,7 +47,9 @@ export default function ContactInfo() {
             )}
             <div className="min-w-0 flex-1">
               <div className="text-[10px] uppercase tracking-[0.26em] text-olive font-medium">{label}</div>
-              {href ? (
+              {href === '__PROTECTED_EMAIL__' ? (
+                <ProtectedEmail className="font-display text-base sm:text-[17px] text-forest hover:text-clay transition-colors hover:underline underline-offset-4 truncate block" />
+              ) : href ? (
                 <a
                   href={href}
                   target={href.startsWith('http') ? '_blank' : undefined}

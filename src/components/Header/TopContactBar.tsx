@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Phone, Mail, Check, Copy } from "lucide-react";
 import { motion } from "framer-motion";
 import { socialLinks } from "./navData";
+import ProtectedEmail, { getProtectedEmail } from "../shared/ProtectedEmail";
 
 export default function TopContactBar() {
   const [copiedEmail, setCopiedEmail] = useState(false);
@@ -10,7 +11,7 @@ export default function TopContactBar() {
   const copyEmailToClipboard = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
-    navigator.clipboard.writeText("gus@havenmconstruction.com");
+    navigator.clipboard.writeText(getProtectedEmail());
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2200);
   };
@@ -36,21 +37,25 @@ export default function TopContactBar() {
           </a>
 
           <div className="relative hidden sm:inline-flex items-center rounded-full bg-white/[0.1] hover:bg-white/[0.2] border border-white/20 pl-1.5 pr-1.5 py-1 text-xs font-sans text-linen transition-all duration-300 hover:border-forest shadow-xs hover:shadow-[0_0_16px_rgba(42,75,60,0.5)]">
-            <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=gus@havenmconstruction.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2"
-              title="Email Haven M Construction on Gmail: gus@havenmconstruction.com"
-              aria-label="Email Haven M Construction at gus@havenmconstruction.com"
-            >
-              <div className="flex h-6 w-6 items-center justify-center rounded-full bg-terracotta text-white shadow-xs group-hover:bg-forest group-hover:text-white transition-all duration-300 shrink-0">
-                <Mail className="h-3.5 w-3.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
-              </div>
-              <span className="font-semibold tracking-tight text-linen group-hover:text-white">
-                gus@havenmconstruction.com
-              </span>
-            </a>
+            <ProtectedEmail>
+              {(email, href) => (
+                <a
+                  href={href}
+                  target={email ? "_blank" : undefined}
+                  rel={email ? "noopener noreferrer" : undefined}
+                  className="group inline-flex items-center gap-2"
+                  title={email ? `Email Haven M Construction on Gmail: ${email}` : "Contact Haven M Construction"}
+                  aria-label="Email Haven M Construction"
+                >
+                  <div className="flex h-6 w-6 items-center justify-center rounded-full bg-terracotta text-white shadow-xs group-hover:bg-forest group-hover:text-white transition-all duration-300 shrink-0">
+                    <Mail className="h-3.5 w-3.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
+                  </div>
+                  <span className="font-semibold tracking-tight text-linen group-hover:text-white">
+                    {email || "Email Us"}
+                  </span>
+                </a>
+              )}
+            </ProtectedEmail>
             <button
               type="button"
               onClick={copyEmailToClipboard}

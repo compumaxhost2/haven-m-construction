@@ -80,8 +80,8 @@ export default function Hero() {
                 fill
                 priority
                 fetchPriority="high"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 70vw, 850px"
-                quality={80}
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 70vw, 800px"
+                quality={70}
                 className="h-full w-full object-cover origin-center"
               />
             </figure>

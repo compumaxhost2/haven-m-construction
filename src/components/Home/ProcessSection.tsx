@@ -1,6 +1,7 @@
 "use client";
 import { useRef } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { processSteps } from '../../data/siteData';
 
 import asset7 from '../../assets/asset-7.webp';
@@ -12,13 +13,14 @@ export default function ProcessSection() {
   return (
     <section id="process" ref={ref} className="mesh-forest grain relative overflow-hidden py-28 text-linen sm:py-40">
       <div className="pointer-events-none absolute inset-0 opacity-40">
-        <img
-          src={(typeof BLUEPRINT_IMG === 'object' && BLUEPRINT_IMG !== null ? ((BLUEPRINT_IMG as any).default?.src || (BLUEPRINT_IMG as any).src || (BLUEPRINT_IMG as any).default || BLUEPRINT_IMG) : BLUEPRINT_IMG)}
-          alt=""
+        <Image
+          src={BLUEPRINT_IMG}
+          alt="Architectural blueprint and construction planning"
           aria-hidden="true"
           loading="lazy"
-          decoding="async"
-          className="absolute right-[-10%] top-[10%] w-[46%] rotate-[8deg] rounded-3xl opacity-40 mix-blend-luminosity"
+          sizes="(max-width: 768px) 60vw, 46vw"
+          quality={70}
+          className="absolute right-[-10%] top-[10%] h-auto w-[46%] rotate-[8deg] rounded-3xl opacity-40 mix-blend-luminosity"
         />
       </div>
       <div className="pointer-events-none absolute -left-40 top-40 h-[420px] w-[420px] rounded-full bg-clay/40 blur-3xl" />

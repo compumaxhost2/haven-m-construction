@@ -3,6 +3,7 @@ import { useState, useRef } from 'react';
 import Image from 'next/image';
 import qrImage from '../../assets/qr.jpeg';
 import { Loader2 } from 'lucide-react';
+import ProtectedEmail from '../shared/ProtectedEmail';
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -91,15 +92,10 @@ export default function ContactSection() {
                 <div>
                   <dt className="text-[10px] uppercase tracking-[0.28em] text-olive font-medium">Email</dt>
                   <dd className="font-display mt-1 text-base sm:text-lg text-forest">
-                    <a
-                      href="https://mail.google.com/mail/?view=cm&fs=1&to=gus@havenmconstruction.com"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <ProtectedEmail
                       className="hover:text-terracotta transition-colors whitespace-nowrap inline-block"
                       title="Email Haven M Construction on Gmail"
-                    >
-                      gus@havenmconstruction.com
-                    </a>
+                    />
                   </dd>
                 </div>
               </dl>

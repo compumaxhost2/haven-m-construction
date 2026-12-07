@@ -1,5 +1,6 @@
 import { ArrowRight, Play, Image as ImageIcon } from "lucide-react";
 import Link from 'next/link';
+import Image from 'next/image';
 
 import addition4 from "../../assets/4.webp";
 import addition5 from "../../assets/5.webp";
@@ -79,11 +80,13 @@ export default function ShowcaseSection() {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               ) : (
-                <img
-                  src={(typeof item.src === 'object' && item.src !== null ? ((item.src as any).default?.src || (item.src as any).src || (item.src as any).default || item.src) : item.src)}
+                <Image
+                  src={item.src}
                   alt={item.title}
+                  fill
                   loading="lazy"
-                  decoding="async"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  quality={75}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               )}

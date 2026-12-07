@@ -74,7 +74,6 @@ const jsonLd = {
   "logo": "https://www.havenmconstruction.com/images/logo.png",
   "image": "https://www.havenmconstruction.com/images/og-image.webp",
   "telephone": "+1-201-264-3506",
-  "email": "gus@havenmconstruction.com",
   "description": "Haven M Construction specializes in veterinary hospital & animal clinic construction, medical build-outs, luxury whole-home additions, boutique offices, and design-build services across Northern New Jersey.",
   "address": {
     "@type": "PostalAddress",

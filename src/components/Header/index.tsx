@@ -3,6 +3,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, useRef } from "react";
 import { AnimatePresence } from "framer-motion";
 import Link from 'next/link';
+import Image from 'next/image';
 import havenLogo from "../../assets/haven-logo.png";
 import TopContactBar from "./TopContactBar";
 import DesktopNav from "./DesktopNav";
@@ -65,14 +66,15 @@ export default function Header() {
             }`}
         >
           <Link href="/" className="flex min-w-0 items-center gap-3 shrink-0 py-0.5">
-            <img
-              src={(typeof havenLogo === 'object' && havenLogo !== null ? ((havenLogo as any).default?.src || (havenLogo as any).src || (havenLogo as any).default || havenLogo) : havenLogo)}
+            <Image
+              src={havenLogo}
               alt="Haven M Construction"
-              width={200}
-              height={80}
+              width={172}
+              height={96}
+              priority
+              quality={80}
               className="h-16 w-auto sm:h-20 lg:h-24 object-contain filter drop-shadow-xs transition-all hover:scale-105"
             />
-
           </Link>
 
           <div className="flex items-center gap-2 sm:gap-3">

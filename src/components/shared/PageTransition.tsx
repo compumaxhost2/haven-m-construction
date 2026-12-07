@@ -2,6 +2,7 @@
 import { ReactNode, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 import havenLogo from "../../assets/haven-logo.png";
 import {
   mainContentVariants,
@@ -65,14 +66,14 @@ export function PageTransition({ children }: { children: ReactNode }) {
             variants={logoVariants}
             className="fixed inset-0 z-[10000] flex items-center justify-center pointer-events-none p-4 transform-gpu"
           >
-            <img
-              src={(typeof havenLogo === 'object' && havenLogo !== null ? ((havenLogo as any).default?.src || (havenLogo as any).src || (havenLogo as any).default || havenLogo) : havenLogo)}
+            <Image
+              src={havenLogo}
               alt="Haven M Construction"
-              width={320}
-              height={140}
+              width={374}
+              height={208}
+              quality={75}
               className="h-24 sm:h-36 md:h-44 lg:h-52 w-auto object-contain brightness-200 drop-shadow-[0_10px_35px_rgba(212,184,134,0.3)]"
             />
-
           </motion.div>
         </motion.div>
       </AnimatePresence>

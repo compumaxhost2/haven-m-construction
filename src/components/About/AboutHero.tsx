@@ -33,7 +33,8 @@ export default function AboutHero() {
                 <span className="inline-block h-px w-10 bg-olive/60" /> About the Practice
               </motion.div>
               <motion.h1 variants={fadeInUp} className="font-display text-[clamp(2.2rem,6vw,5.5rem)] leading-[0.92] tracking-[-0.03em] text-forest">
-                A studio dedicated to the <span className="italic text-terracotta">art of making.</span>
+                A studio dedicated to the  <span className="italic text-terracotta">art of making.</span>
+                A studio dedicated to the  <span className="italic text-terracotta">art of making.</span>
                 <span className="sr-only"> — Veterinary Hospital &amp; Design-Build Contractor in Northern NJ</span>
               </motion.h1>
               <motion.p variants={fadeInUp} className="mt-8 text-lg leading-relaxed text-forest-deep max-w-md">

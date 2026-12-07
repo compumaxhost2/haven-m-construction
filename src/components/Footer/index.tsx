@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { footerLinks, socials } from './footerData';
+import ProtectedEmail from '../shared/ProtectedEmail';
 
 export default function Footer() {
   return (
@@ -62,7 +63,9 @@ export default function Footer() {
                 <ul className="mt-4 space-y-2.5 text-sm text-linen/80">
                   {items.map((item) => (
                     <li key={item.label}>
-                      {item.href === "#" ? (
+                      {item.href === "__PROTECTED_EMAIL__" ? (
+                        <ProtectedEmail className="hover:text-linen transition-colors" />
+                      ) : item.href === "#" ? (
                         item.label
                       ) : item.href.startsWith("mailto:") ||
                         item.href.startsWith("tel:") ||
