@@ -48,7 +48,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" ref={ref} className="mesh-warm relative py-16 sm:py-28 lg:py-40" style={{ overflow: 'clip' }}>
+    <section id="contact" ref={ref} className="mesh-warm relative py-14 sm:py-20 lg:py-24" style={{ overflow: 'clip' }}>
       {/* Glows — kept inside but clipped so they never cause horizontal scroll */}
       <div className="pointer-events-none absolute -top-40 -left-40 h-[500px] w-[500px] rounded-full bg-gradient-to-br from-[#9dbd90] to-[#c7e3bb] opacity-40 blur-[120px]" />
       <div className="pointer-events-none absolute -bottom-40 -right-40 h-[500px] w-[500px] rounded-full bg-gradient-to-tl from-[#e58a5b] to-[#f3cbab] opacity-40 blur-[120px]" />
@@ -70,9 +70,8 @@ export default function ContactSection() {
                   fontSize: 'clamp(2rem, 4.8vw, 4rem)',
                 }}
               >
-                Tell us about<br />
-                <span className="whitespace-nowrap">the <span className="italic text-terracotta">project</span> you&apos;re</span><br />
-                imagining.
+                Start Your{' '}
+                <span className="italic text-terracotta">Construction Project</span>
               </h2>
 
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-forest-deep max-w-lg">

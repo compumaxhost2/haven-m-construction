@@ -43,7 +43,7 @@ export default function DesignBuildPage() {
             </motion.h1>
 
             <motion.p variants={fadeIn} className="text-[18px] sm:text-[22px] leading-[1.6] text-forest-deep/80 font-light mb-10">
-              Haven M Construction provides integrated design-build construction services from Verona, New Jersey, serving Bergen, Essex, Morris, Union, and Passaic Counties. From concept and design coordination through construction and final walkthrough, we bring the key stages of your project together under one coordinated approach.
+              Haven M Construction provides integrated design-build construction services from Verona, New Jersey, serving Bergen, Essex, Morris, Passaic, Union, and Somerset Counties. From concept and design coordination through construction and final walkthrough, we bring the key stages of your project together under one coordinated approach.
             </motion.p>
 
             <motion.div variants={fadeIn} className="flex flex-wrap items-center gap-3">
@@ -54,6 +54,7 @@ export default function DesignBuildPage() {
                 { name: 'Morris', path: '/design-build-morris-county-nj' },
                 { name: 'Passaic', path: '/design-build-passaic-county-nj' },
                 { name: 'Union', path: '/design-build-union-county-nj' },
+                { name: 'Somerset', path: '/services/design-build-somerset-county-nj' },
               ].map((county) => (
                 <Link key={county.name}
                   href={county.path}
@@ -321,7 +322,7 @@ export default function DesignBuildPage() {
               { q: 'Can design-build be used for commercial renovations?', a: 'Yes. Design-build can be used for commercial renovations, interior build-outs, additions, expansions, and new construction.' },
               { q: 'What Does Design-Build Construction Cost?', a: 'There is no standard price for a design-build project. Cost depends on the size and condition of the property, project type, design complexity, materials, structural requirements, plumbing, electrical, HVAC, finishes, equipment, permits, and overall scope. A project-specific scope and property evaluation are needed to develop a meaningful estimate.' },
               { q: 'How Long Does Design-Build Construction Take?', a: 'Every project has a different timeline. Design and engineering requirements, permitting, property conditions, materials, project size, and construction complexity can all affect the schedule. A project-specific timeline can be established once the scope is defined.' },
-              { q: 'What areas does Haven M Construction serve?', a: 'Haven M Construction is based in Verona, New Jersey and serves Bergen, Essex, Morris, Union, and Passaic Counties.' },
+              { q: 'What areas does Haven M Construction serve?', a: 'Haven M Construction is based in Verona, New Jersey and serves Bergen, Essex, Morris, Passaic, Union, and Somerset Counties.' },
             ].map((faq, i) => {
               const isOpen = openFaq === i;
               return (
@@ -387,6 +388,7 @@ export default function DesignBuildPage() {
                   { name: 'Morris County', path: '/design-build-morris-county-nj' },
                   { name: 'Passaic County', path: '/design-build-passaic-county-nj' },
                   { name: 'Union County', path: '/design-build-union-county-nj' },
+                  { name: 'Somerset County', path: '/services/design-build-somerset-county-nj' },
                 ].map((county) => (
                   <Link key={county.name}
                     href={county.path}
@@ -430,7 +432,7 @@ export default function DesignBuildPage() {
             <motion.div variants={fadeIn} className="pt-12 mt-12 border-t border-linen/10 flex flex-col items-center gap-4 text-linen/40 text-[14px]">
               <p className="font-medium text-linen/80">Haven M Construction</p>
               <p>Verona, New Jersey</p>
-              <p className="italic">Serving Bergen, Essex, Morris, Union & Passaic Counties</p>
+              <p className="italic">Serving Bergen, Essex, Morris, Passaic, Union &amp; Somerset Counties</p>
             </motion.div>
 
             <motion.div variants={fadeIn} className="pt-8 flex justify-center">

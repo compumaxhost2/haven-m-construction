@@ -57,7 +57,7 @@ export default function VeterinaryHospitalConstructionPage() {
             </motion.p>
 
             <motion.p variants={fadeIn} className="text-[16px] sm:text-[18px] leading-[1.8] text-forest-deep/80 font-light mb-10">
-              Haven M Construction provides veterinary hospital and veterinary facility construction services from Verona, New Jersey, serving Bergen, Essex, Morris, Union, and Passaic Counties. We help develop veterinary spaces around the needs of veterinarians, staff, patients, and pet owners—from initial planning through construction and final completion.
+              Haven M Construction provides veterinary hospital and veterinary facility construction services from Verona, New Jersey, serving Bergen, Essex, Morris, Passaic, Union, and Somerset Counties. We help develop veterinary spaces around the needs of veterinarians, staff, patients, and pet owners—from initial planning through construction and final completion.
             </motion.p>
 
             <motion.div variants={fadeIn} className="flex flex-wrap items-center gap-3">
@@ -68,6 +68,7 @@ export default function VeterinaryHospitalConstructionPage() {
                 { name: 'Morris', path: '/veterinary-hospital-construction-morris-county-nj' },
                 { name: 'Passaic', path: '/veterinary-hospital-construction-passaic-county-nj' },
                 { name: 'Union', path: '/veterinary-hospital-construction-union-county-nj' },
+                { name: 'Somerset', path: '/veterinary-hospital-construction-somerset-county-nj' },
               ].map((county) => (
                 <Link
                   key={county.name}
@@ -339,6 +340,7 @@ export default function VeterinaryHospitalConstructionPage() {
                   { title: 'Morris County', link: '/veterinary-hospital-construction-morris-county-nj' },
                   { title: 'Passaic County', link: '/veterinary-hospital-construction-passaic-county-nj' },
                   { title: 'Union County', link: '/veterinary-hospital-construction-union-county-nj' },
+                  { title: 'Somerset County', link: '/veterinary-hospital-construction-somerset-county-nj' },
                 ].map((item, i) => (
                   <Link
                     key={i}
@@ -388,7 +390,7 @@ export default function VeterinaryHospitalConstructionPage() {
             <motion.div variants={fadeIn} className="pt-12 mt-12 border-t border-linen/10 flex flex-col items-center gap-4 text-linen/40 text-[14px]">
               <p className="font-medium text-linen/80">Haven M Construction</p>
               <p>Verona, New Jersey</p>
-              <p className="italic">Serving Bergen, Essex, Morris, Union & Passaic Counties</p>
+              <p className="italic">Serving Bergen, Essex, Morris, Passaic, Union &amp; Somerset Counties</p>
             </motion.div>
 
           </motion.div>

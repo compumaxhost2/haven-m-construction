@@ -21,7 +21,7 @@ export default function Hero() {
     <section
       id="top"
       ref={ref}
-      className="relative overflow-hidden pt-48 pb-20 sm:pt-56 sm:pb-36 lg:pt-64"
+      className="relative overflow-hidden pt-48 pb-14 sm:pt-52 sm:pb-16 lg:pt-56"
       style={{
         backgroundColor: '#F6F4EE',
         backgroundImage: [
@@ -34,46 +34,36 @@ export default function Hero() {
       <HeroBackground />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive">
             <span className="inline-block h-px w-10 bg-olive/60" />
             Est. 2000 · Veterinary &amp; Design-Build Studio
           </div>
 
-          <h1 className="font-display col-span-12 text-[clamp(2.5rem,9.5vw,10rem)] leading-[0.92] tracking-[-0.03em] text-forest lg:col-span-9">
-            <div className="overflow-hidden py-2 -my-2">
-              <div className="origin-bottom-left flex flex-wrap items-center">
-                <span>Built</span>
-                <span className="mx-3 inline-block align-middle text-clay sm:mx-5">·</span>
-                <span className="italic text-terracotta">with</span>
-              </div>
-            </div>
-            <div className="overflow-hidden py-2 -my-2">
-              <div className="origin-bottom-left">intention.</div>
-            </div>
-            <span className="sr-only">
-              Veterinary Hospital Construction &amp; Design-Build Contractor in Northern NJ
-            </span>
+          <h1 className="font-display col-span-12 text-[clamp(1.75rem,3vw,2.85rem)] leading-[1.08] tracking-[-0.02em] text-forest lg:col-span-7">
+            Veterinary Hospital Construction &amp;{' '}
+            <span className="italic text-terracotta">Design-Build Contractor</span>{' '}
+            in Northern New Jersey
           </h1>
 
-          <div className="col-span-12 flex flex-col justify-start gap-8 lg:col-span-3 lg:pt-0 lg:gap-20">
-            <p className="max-w-xs text-[17px] leading-relaxed text-forest-deep">
-              Haven M Construction specializes in <span className="italic text-terracotta">veterinary hospitals</span>, medical clinics, and bespoke residential design-build across Northern New Jersey.
+          <div className="col-span-12 flex flex-col justify-start gap-5 lg:col-span-5 lg:pt-0">
+            <p className="max-w-xl text-[15px] leading-relaxed text-forest-deep">
+              Haven M Construction specializes in veterinary hospital construction, commercial design-build, and custom residential construction throughout Northern New Jersey. From specialized animal healthcare facilities to thoughtfully designed home additions and commercial spaces, we bring careful planning, quality craftsmanship, and a detail-driven approach to every project.
             </p>
-            <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-wrap items-center gap-5">
               <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-medium text-linen transition-transform hover:scale-[1.03] active:scale-[0.97]">
-                Begin a project <span aria-hidden="true">→</span>
+                Discuss Your Project <span aria-hidden="true">→</span>
               </Link>
               <Link href="/showcase" className="inline-flex items-center gap-1 text-sm font-medium text-forest-deep hover:text-forest transition-colors">
-                See the work →
+                Explore Our Work <span aria-hidden="true">→</span>
               </Link>
             </div>
           </div>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-4">
           <div className="col-span-12 lg:col-span-8">
-            <figure className="relative overflow-hidden rounded-[24px] aspect-[16/9] lg:aspect-[4/3] shadow-[0_32px_80px_-24px_rgba(28,58,42,0.35)] bg-[#1C3A2A]/10">
+            <figure className="relative overflow-hidden rounded-[24px] aspect-[16/10] lg:aspect-auto lg:h-[420px] shadow-[0_32px_80px_-24px_rgba(28,58,42,0.35)] bg-[#1C3A2A]/10">
               <Image
                 src={HERO_IMG}
                 alt="Sunlit residence interior — Ridgemont Residence"
@@ -88,7 +78,7 @@ export default function Hero() {
           </div>
 
           <div className="col-span-12 grid grid-cols-2 gap-4 lg:col-span-4 lg:grid-cols-1">
-            <figure className="relative overflow-hidden rounded-[18px] aspect-[4/3] lg:aspect-[4/3] bg-[#1C3A2A]/10">
+            <figure className="relative overflow-hidden rounded-[18px] aspect-[4/3] lg:aspect-auto lg:h-[202px] bg-[#1C3A2A]/10">
               <Image
                 src={CLINIC_IMG}
                 alt="Pine Grove Animal Hospital interior"
@@ -98,7 +88,7 @@ export default function Hero() {
                 className="h-full w-full object-cover origin-center"
               />
             </figure>
-            <figure className="relative overflow-hidden rounded-[18px] aspect-[4/3] lg:aspect-[4/3] bg-[#1C3A2A]/10">
+            <figure className="relative overflow-hidden rounded-[18px] aspect-[4/3] lg:aspect-auto lg:h-[202px] bg-[#1C3A2A]/10">
               <Image
                 src={OFFICE_IMG}
                 alt="Cedar & Stone boutique office interior"

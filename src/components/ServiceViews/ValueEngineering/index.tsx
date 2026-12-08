@@ -52,6 +52,7 @@ export default function ValueEngineeringPage() {
                 { name: 'Morris', path: '/value-engineering-morris-county-nj' },
                 { name: 'Passaic', path: '/value-engineering-passaic-county-nj' },
                 { name: 'Union', path: '/value-engineering-union-county-nj' },
+                { name: 'Somerset', path: '/value-engineering-somerset-county-nj' },
               ].map((county) => (
                 <Link key={county.name}
                   href={county.path}
@@ -222,7 +223,7 @@ export default function ValueEngineeringPage() {
                 Serving Five <br /><span className="italic text-terracotta">North Jersey Counties</span>
               </motion.h2>
               <motion.p variants={fadeIn} className="text-[17px] leading-[1.8] text-forest-deep/80 font-light max-w-md">
-                Haven M Construction provides value engineering support in Verona and throughout Bergen, Essex, Morris, Union, and Passaic counties in New Jersey. Each market presents different project conditions. A value engineering review should therefore consider the actual building, site, design, scope, schedule, and objectives rather than relying on generic cost-cutting recommendations.
+                Haven M Construction provides value engineering support in Verona and throughout Bergen, Essex, Morris, Passaic, Union, and Somerset counties in New Jersey. Each market presents different project conditions. A value engineering review should therefore consider the actual building, site, design, scope, schedule, and objectives rather than relying on generic cost-cutting recommendations.
               </motion.p>
             </div>
 
@@ -234,6 +235,7 @@ export default function ValueEngineeringPage() {
                   { name: 'Morris County', path: '/value-engineering-morris-county-nj' },
                   { name: 'Union County', path: '/value-engineering-union-county-nj' },
                   { name: 'Passaic County', path: '/value-engineering-passaic-county-nj' },
+                  { name: 'Somerset County', path: '/value-engineering-somerset-county-nj' },
                 ].map((county) => (
                   <Link key={county.name}
                     href={county.path}
@@ -276,7 +278,7 @@ export default function ValueEngineeringPage() {
             <motion.div variants={fadeIn} className="pt-12 mt-12 border-t border-linen/10 flex flex-col items-center gap-4 text-linen/40 text-[14px]">
                <p className="font-medium text-linen/80">Haven M Construction</p>
                <p>Verona, New Jersey</p>
-               <p className="italic">Serving Bergen, Essex, Morris, Union & Passaic Counties</p>
+               <p className="italic">Serving Bergen, Essex, Morris, Passaic, Union &amp; Somerset Counties</p>
             </motion.div>
 
             <motion.div variants={fadeIn} className="pt-8 flex justify-center">

@@ -43,7 +43,15 @@ const nextConfig = {
         destination: '/services/whole-home-additions/:county-county-nj',
       },
       {
+        source: '/services/whole-home-additions-:county-county-nj',
+        destination: '/services/whole-home-additions/:county-county-nj',
+      },
+      {
         source: '/design-build-:county-county-nj',
+        destination: '/services/design-build/:county-county-nj',
+      },
+      {
+        source: '/services/design-build-:county-county-nj',
         destination: '/services/design-build/:county-county-nj',
       },
       {

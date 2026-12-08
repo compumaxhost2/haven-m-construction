@@ -57,7 +57,7 @@ export default function BoutiqueOfficeConstructionPage() {
             </motion.p>
 
             <motion.p variants={fadeIn} className="text-[16px] sm:text-[18px] leading-[1.8] text-forest-deep/80 font-light mb-10">
-              Haven M Construction provides boutique office construction and renovation services from Verona, New Jersey, serving Bergen, Essex, Morris, Union, and Passaic Counties. We help business owners create polished, functional spaces for creative studios, executive offices, professional practices, and small firm headquarters.
+              Haven M Construction provides boutique office construction and renovation services from Verona, New Jersey, serving Bergen, Essex, Morris, Passaic, Union, and Somerset Counties. We help business owners create polished, functional spaces for creative studios, executive offices, professional practices, and small firm headquarters.
             </motion.p>
 
             <motion.div variants={fadeIn} className="flex flex-wrap items-center gap-3">
@@ -68,6 +68,7 @@ export default function BoutiqueOfficeConstructionPage() {
                 { name: 'Morris', path: '/boutique-office-construction-morris-county-nj' },
                 { name: 'Passaic', path: '/boutique-office-construction-passaic-county-nj' },
                 { name: 'Union', path: '/boutique-office-construction-union-county-nj' },
+                { name: 'Somerset', path: '/boutique-office-construction-somerset-county-nj' },
               ].map((county) => (
                 <Link key={county.name}
                   href={county.path}
@@ -339,6 +340,7 @@ export default function BoutiqueOfficeConstructionPage() {
                   { title: 'Morris County', link: '/boutique-office-construction-morris-county-nj' },
                   { title: 'Passaic County', link: '/boutique-office-construction-passaic-county-nj' },
                   { title: 'Union County', link: '/boutique-office-construction-union-county-nj' },
+                  { title: 'Somerset County', link: '/boutique-office-construction-somerset-county-nj' },
                 ].map((item, i) => (
                   <Link key={i}
                     href={item.link}
@@ -387,7 +389,7 @@ export default function BoutiqueOfficeConstructionPage() {
             <motion.div variants={fadeIn} className="pt-12 mt-12 border-t border-linen/10 flex flex-col items-center gap-4 text-linen/40 text-[14px]">
               <p className="font-medium text-linen/80">Haven M Construction</p>
               <p>Verona, New Jersey</p>
-              <p className="italic">Serving Bergen, Essex, Morris, Union & Passaic Counties</p>
+              <p className="italic">Serving Bergen, Essex, Morris, Passaic, Union &amp; Somerset Counties</p>
             </motion.div>
 
           </motion.div>

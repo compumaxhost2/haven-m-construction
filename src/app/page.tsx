@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import HomePage from '../components/Home';
 
 export const metadata: Metadata = {
-  title: 'Veterinary Construction & Design-Build NJ | Haven M',
-  description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices. Call Haven M.',
+  title: 'Veterinary Hospital & Design-Build Contractor NJ | Haven M',
+  description: 'Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.',
   alternates: {
     canonical: 'https://www.havenmconstruction.com/',
   },
   openGraph: {
-    title: 'Veterinary Construction & Design-Build NJ | Haven M',
-    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices.',
+    title: 'Veterinary Hospital & Design-Build Contractor NJ | Haven M',
+    description: 'Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.',
     url: 'https://www.havenmconstruction.com/',
     siteName: 'Haven M Construction',
     images: [
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Veterinary Construction & Design-Build NJ | Haven M',
-    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices.',
+    title: 'Veterinary Hospital & Design-Build Contractor NJ | Haven M',
+    description: 'Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.',
     images: ['https://www.havenmconstruction.com/images/og-image.webp'],
   },
 };

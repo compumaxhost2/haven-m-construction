@@ -112,20 +112,20 @@ export default function TestimonialsSection() {
 
   return (
     <section
-      className="relative overflow-hidden bg-linen py-28 sm:py-36"
+      className="relative overflow-hidden bg-linen py-14 sm:py-20"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-8">
         {/* Header Row */}
-        <header className="mb-14 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+        <header className="mb-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div>
             <div className="mb-4 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive">
               <span className="inline-block h-px w-10 bg-olive/60" />
               05 — Voices
             </div>
             <h2 className="font-display text-[clamp(2rem,5vw,3.75rem)] leading-[1.02] tracking-[-0.02em] text-forest">
-              Trusted by <span className="italic text-terracotta">clients</span> across New Jersey.
+              What Our <span className="italic text-terracotta">Clients Say</span>
             </h2>
           </div>
 

@@ -29,8 +29,8 @@ import { PageTransition } from '../components/shared/PageTransition';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.havenmconstruction.com'),
-  title: 'Veterinary Construction & Design-Build NJ | Haven M',
-  description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices. Call Haven M.',
+  title: 'Veterinary Hospital & Design-Build Contractor NJ | Haven M',
+  description: 'Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.',
   authors: [{ name: 'Haven M Construction' }],
   alternates: {
     canonical: 'https://www.havenmconstruction.com/',
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'Veterinary Construction & Design-Build NJ | Haven M',
-    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices. Call Haven M.',
+    title: 'Veterinary Hospital & Design-Build Contractor NJ | Haven M',
+    description: 'Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.',
     url: 'https://www.havenmconstruction.com/',
     siteName: 'Haven M Construction',
     images: [
@@ -55,8 +55,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Veterinary Construction & Design-Build NJ | Haven M',
-    description: 'Northern NJ veterinary hospital & animal clinic builder. Specializing in medical build-outs, luxury home additions & boutique offices.',
+    title: 'Veterinary Hospital & Design-Build Contractor NJ | Haven M',
+    description: 'Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.',
     images: ['https://www.havenmconstruction.com/images/og-image.webp'],
   },
 };
@@ -74,7 +74,7 @@ const jsonLd = {
   "logo": "https://www.havenmconstruction.com/images/logo.png",
   "image": "https://www.havenmconstruction.com/images/og-image.webp",
   "telephone": "+1-201-264-3506",
-  "description": "Haven M Construction specializes in veterinary hospital & animal clinic construction, medical build-outs, luxury whole-home additions, boutique offices, and design-build services across Northern New Jersey.",
+  "description": "Haven M Construction provides veterinary hospital construction, commercial design-build, and custom home additions throughout Northern New Jersey. Based in Verona, NJ. Contact us to discuss your project.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Verona",
@@ -127,6 +127,10 @@ const jsonLd = {
     {
       "@type": "AdministrativeArea",
       "name": "Union County, NJ"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Somerset County, NJ"
     }
   ],
   "makesOffer": [

@@ -150,7 +150,7 @@ export default function ServicesPage() {
             <span className="text-[11px] uppercase tracking-[0.24em] text-forest/70 font-medium mr-2">
               Serving:
             </span>
-            {['Bergen', 'Essex', 'Morris', 'Passaic', 'Union'].map((county) => (
+            {['Bergen', 'Essex', 'Morris', 'Passaic', 'Union', 'Somerset'].map((county) => (
               <div key={county} className="flex items-center gap-2 rounded-full border border-forest/15 bg-white/40 backdrop-blur-sm px-6 py-2.5 text-[15px] font-medium text-forest">
                 {county}
               </div>

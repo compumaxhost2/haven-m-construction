@@ -52,6 +52,7 @@ export default function WholeHomeAdditionsPage() {
                 { name: 'Morris', path: '/whole-home-additions-morris-county-nj' },
                 { name: 'Passaic', path: '/whole-home-additions-passaic-county-nj' },
                 { name: 'Union', path: '/whole-home-additions-union-county-nj' },
+                { name: 'Somerset', path: '/services/whole-home-additions-somerset-county-nj' },
               ].map((county) => (
                 <Link key={county.name}
                   href={county.path}
@@ -301,6 +302,7 @@ export default function WholeHomeAdditionsPage() {
                   { name: 'Morris County', path: '/whole-home-additions-morris-county-nj' },
                   { name: 'Passaic County', path: '/whole-home-additions-passaic-county-nj' },
                   { name: 'Union County', path: '/whole-home-additions-union-county-nj' },
+                  { name: 'Somerset County', path: '/services/whole-home-additions-somerset-county-nj' },
                 ].map((county) => (
                   <Link key={county.name}
                     href={county.path}
