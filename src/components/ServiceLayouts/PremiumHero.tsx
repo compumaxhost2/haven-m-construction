@@ -7,12 +7,13 @@ import { fadeIn, staggerContainer } from '../ServiceLayouts';
 interface PremiumHeroProps {
   badge: string;
   title: React.ReactNode;
+  titleClassName?: string;
   description: string;
   servingLabel?: string;
   servingLinks?: Array<{ name: string; path: string }>;
 }
 
-export function PremiumHero({ badge, title, description, servingLabel = "Serving:", servingLinks }: PremiumHeroProps) {
+export function PremiumHero({ badge, title, titleClassName, description, servingLabel = "Serving:", servingLinks }: PremiumHeroProps) {
   return (
     <section className="relative overflow-hidden pt-40 pb-24 sm:pt-64 sm:pb-40 bg-[#F6F4EE]">
       <div className="absolute inset-0 pointer-events-none opacity-[0.04]"
@@ -28,7 +29,12 @@ export function PremiumHero({ badge, title, description, servingLabel = "Serving
             <span className="inline-block h-px w-12 bg-forest/40" /> {badge}
           </motion.div>
 
-          <motion.h1 variants={fadeIn} className="font-display text-[clamp(3.8rem,9vw,7.5rem)] text-forest leading-[0.95] tracking-[-0.04em] mb-8">
+          <motion.h1
+            variants={fadeIn}
+            className={`font-display text-forest mb-8 ${
+              titleClassName || 'text-[clamp(3.8rem,9vw,7.5rem)] leading-[0.95] tracking-[-0.04em]'
+            }`}
+          >
             {title}
           </motion.h1>
 

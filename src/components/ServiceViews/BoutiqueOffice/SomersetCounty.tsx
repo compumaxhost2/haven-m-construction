@@ -115,6 +115,7 @@ export default function BoutiqueOfficeSomersetCountyPage() {
     <ServicePageWrapper>
       <PremiumHero
         badge="SOMERSET COUNTY, NJ"
+        titleClassName="text-[clamp(2.5rem,5.8vw,5rem)] leading-[1.02] tracking-[-0.025em]"
         title={
           <>
             Boutique Office Construction &amp; Commercial Office Renovation in{' '}

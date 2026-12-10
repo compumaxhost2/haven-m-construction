@@ -120,6 +120,7 @@ export default function ValueEngineeringSomersetCountyPage() {
     <ServicePageWrapper>
       <PremiumHero
         badge="SOMERSET COUNTY, NJ"
+        titleClassName="text-[clamp(2.2rem,5vw,4.25rem)] leading-[1.04] tracking-[-0.025em]"
         title={
           <>
             Construction Value Engineering Services in{' '}
