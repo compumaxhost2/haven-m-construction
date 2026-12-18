@@ -1,9 +1,11 @@
 "use client";
 import { useState, useEffect } from "react";
+import dynamic from "next/dynamic";
 import { showcaseData, showcaseOrder, ShowcaseItem } from "./showcaseData";
 import ShowcaseHeader from "./ShowcaseHeader";
 import ShowcaseGrid from "./ShowcaseGrid";
-import ShowcaseModal from "./ShowcaseModal";
+
+const ShowcaseModal = dynamic(() => import("./ShowcaseModal"), { ssr: false });
 
 export default function ShowcasePage() {
   const [filter, setFilter] = useState("All");

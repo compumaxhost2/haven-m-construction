@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -334,17 +335,13 @@ export default function BlogArticle({ activePost, nextPost, setSelectedPostId }:
 
         {/* 1. Feature Widescreen Hero Image */}
         <div className="relative rounded-3xl overflow-hidden bg-sand shadow-2xl border border-forest/15 aspect-[16/9] sm:aspect-[2.2/1] max-h-[500px]">
-          <img
-            src={
-              typeof activePost.image === "object" && activePost.image !== null
-                ? (activePost.image as any).default?.src ||
-                (activePost.image as any).src ||
-                (activePost.image as any).default ||
-                activePost.image
-                : activePost.image
-            }
+          <Image
+            src={activePost.image}
             alt={activePost.imageAlt || activePost.ogImageAlt || activePost.title}
-            className="w-full h-full object-cover"
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 1024px"
+            className="object-cover"
           />
         </div>
 
@@ -658,17 +655,13 @@ export default function BlogArticle({ activePost, nextPost, setSelectedPostId }:
               className="group flex items-center gap-6 p-6 sm:p-7 rounded-3xl bg-white/80 backdrop-blur-md border border-forest/15 hover:border-terracotta/40 shadow-sm hover:shadow-xl transition-all duration-500"
             >
               <div className="w-24 h-24 rounded-2xl overflow-hidden shrink-0 bg-sand relative shadow-inner">
-                <img
-                  src={
-                    typeof nextPost.image === "object" && nextPost.image !== null
-                      ? (nextPost.image as any).default?.src ||
-                      (nextPost.image as any).src ||
-                      (nextPost.image as any).default ||
-                      nextPost.image
-                      : nextPost.image
-                  }
+                <Image
+                  src={nextPost.image}
                   alt={nextPost.imageAlt || nextPost.ogImageAlt || nextPost.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  fill
+                  loading="lazy"
+                  sizes="96px"
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
                 />
               </div>
               <div className="flex-1 min-w-0 space-y-1">

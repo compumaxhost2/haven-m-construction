@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { createPortal } from "react-dom";
@@ -82,10 +83,12 @@ export default function ShowcaseModal({
                 className="w-auto h-auto max-w-full max-h-full object-contain rounded-xl shadow-[0_20px_60px_rgba(0,0,0,0.8)]"
               />
             ) : (
-              <img
-                src={(typeof activeMedia.src === 'object' && activeMedia.src !== null ? ((activeMedia.src as any).default?.src || (activeMedia.src as any).src || (activeMedia.src as any).default || activeMedia.src) : activeMedia.src)}
+              <Image
+                src={activeMedia.src}
                 alt={activeMedia.title}
-                className="w-auto h-auto max-w-full max-h-full object-contain rounded-xl shadow-[0_20px_60px_rgba(0,0,0,0.8)]"
+                fill
+                sizes="90vw"
+                className="object-contain rounded-xl drop-shadow-[0_20px_60px_rgba(0,0,0,0.8)]"
               />
             )}
           </motion.div>

@@ -1,6 +1,8 @@
 import Script from 'next/script';
 import type { Metadata } from 'next';
 import { Fraunces, Inter_Tight, JetBrains_Mono } from 'next/font/google';
+import { SpeedInsights } from '@vercel/speed-insights/next';
+import WebVitals from '../components/shared/WebVitals';
 import '../index.css'; // Make sure this path points to your global css
 
 const fraunces = Fraunces({
@@ -295,6 +297,8 @@ export default function RootLayout({
           <MobileBottomBar />
           <Footer />
         </div>
+        <SpeedInsights />
+        <WebVitals />
       </body>
     </html>
   );

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Sparkles, Compass } from "lucide-react";
 import { blogPosts } from "./blogData";
@@ -45,17 +46,13 @@ export default function BlogGrid({ setSelectedPostId }: BlogGridProps) {
             >
               {/* Top Image Container (Clean Widescreen Landscape Photo) */}
               <div className="relative overflow-hidden bg-sand aspect-[16/10] w-full">
-                <img
-                  src={
-                    typeof post.image === "object" && post.image !== null
-                      ? (post.image as any).default?.src ||
-                        (post.image as any).src ||
-                        (post.image as any).default ||
-                        post.image
-                      : post.image
-                  }
+                <Image
+                  src={post.image}
                   alt={post.imageAlt || post.ogImageAlt || post.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                  fill
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
               </div>
 

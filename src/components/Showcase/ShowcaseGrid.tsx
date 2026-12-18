@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Play, Image as ImageIcon } from "lucide-react";
 import { ShowcaseItem } from "./showcaseData";
@@ -31,10 +32,13 @@ export default function ShowcaseGrid({ filteredData, setActiveMedia }: ShowcaseG
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 pointer-events-none"
               />
             ) : (
-              <img
-                src={(typeof item.src === 'object' && item.src !== null ? ((item.src as any).default?.src || (item.src as any).src || (item.src as any).default || item.src) : item.src)}
+              <Image
+                src={item.src}
                 alt={item.title}
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                fill
+                loading="lazy"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
               />
             )}
             <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />

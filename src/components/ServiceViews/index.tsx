@@ -1,5 +1,6 @@
 import { services } from '../../data/siteData';
 import ProcessSection from '../../components/Home/ProcessSection';
+import Image from 'next/image';
 import Link from 'next/link';
 
 import asset2 from '../../assets/asset-2.webp';
@@ -167,8 +168,15 @@ export default function ServicesPage() {
               <div key={service.num} className={`grid grid-cols-1 lg:grid-cols-12 gap-8 items-center ${i % 2 !== 0 ? 'lg:[&>*:first-child]:order-2' : ''}`}>
                 <div className="col-span-1 lg:col-span-6">
                   <Link href={service.link || "/contact"} className="block overflow-hidden rounded-[24px]">
-                    <figure className="aspect-[16/10] overflow-hidden">
-                      <img src={(typeof service.img === 'object' && service.img !== null ? ((service.img as any).default?.src || (service.img as any).src || (service.img as any).default || service.img) : service.img)} alt={service.title} className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" loading="lazy" />
+                    <figure className="relative aspect-[16/10] overflow-hidden">
+                      <Image
+                        src={service.img}
+                        alt={service.title}
+                        fill
+                        loading="lazy"
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                        className="object-cover transition-transform duration-700 hover:scale-105"
+                      />
                     </figure>
                   </Link>
                 </div>

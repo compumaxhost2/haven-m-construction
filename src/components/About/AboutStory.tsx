@@ -1,4 +1,5 @@
 "use client";
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { staggerContainer, fadeInUp, scaleIn } from './animationVariants';
@@ -18,8 +19,15 @@ export default function AboutStory() {
             viewport={{ once: true, margin: "-100px" }}
             variants={scaleIn}
           >
-            <figure className="aspect-[4/5] overflow-hidden rounded-[24px] shadow-xl shadow-forest/5">
-              <img src={(typeof TEAM_IMG === 'object' && TEAM_IMG !== null ? ((TEAM_IMG as any).default?.src || (TEAM_IMG as any).src || (TEAM_IMG as any).default || TEAM_IMG) : TEAM_IMG)} alt="Haven M craftspeople at work" className="h-full w-full object-cover hover:scale-105 transition-transform duration-1000" loading="lazy" />
+            <figure className="relative aspect-[4/5] overflow-hidden rounded-[24px] shadow-xl shadow-forest/5">
+              <Image
+                src={TEAM_IMG}
+                alt="Haven M craftspeople at work"
+                fill
+                loading="lazy"
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover hover:scale-105 transition-transform duration-1000"
+              />
             </figure>
           </motion.div>
           <motion.div 
