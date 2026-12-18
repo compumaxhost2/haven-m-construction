@@ -38,8 +38,8 @@ export default function WhyChooseSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           <div className="lg:col-span-5">
-            <div className="mb-6 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive">
-              <span className="inline-block h-px w-10 bg-olive/60" />
+            <div className="mb-6 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-forest-deep">
+              <span className="inline-block h-px w-10 bg-forest-deep/60" />
               Why Haven M
             </div>
 

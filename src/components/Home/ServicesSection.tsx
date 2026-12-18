@@ -52,12 +52,12 @@ const homepageServices = [
 export default function ServicesSection() {
   return (
     <section id="services" className="relative overflow-hidden bg-sand py-14 sm:py-20">
-      <div className="pointer-events-none absolute -top-40 right-[-6%] h-[380px] w-[380px] rounded-full bg-sage/40 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -top-40 right-[-6%] h-[380px] w-[380px] rounded-full bg-sage/40 blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-8">
         <header className="mb-10 grid grid-cols-1 lg:grid-cols-12 items-end gap-6">
-          <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive">
-            <span className="inline-block h-px w-10 bg-olive/60" />
+          <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-forest-deep">
+            <span className="inline-block h-px w-10 bg-forest-deep/60" />
             What We Build
           </div>
 

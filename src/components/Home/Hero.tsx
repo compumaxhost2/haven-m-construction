@@ -35,8 +35,8 @@ export default function Hero() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
-          <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive">
-            <span className="inline-block h-px w-10 bg-olive/60" />
+          <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-forest-deep">
+            <span className="inline-block h-px w-10 bg-forest-deep/60" />
             Est. 2000 · Veterinary &amp; Design-Build Studio
           </div>
 

@@ -60,8 +60,8 @@ export default function ContactSection() {
           {/* ── Left: copy & review QR ── */}
           <div className="min-w-0 flex flex-col justify-between h-full space-y-6">
             <div>
-              <div className="mb-4 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-olive font-medium">
-                <span className="inline-block h-px w-10 bg-olive/60" /> 06 — Begin
+              <div className="mb-4 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-forest-deep font-medium">
+                <span className="inline-block h-px w-10 bg-forest-deep/60" /> 06 — Begin
               </div>
 
               <h2
@@ -81,7 +81,7 @@ export default function ContactSection() {
 
               <dl className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.28em] text-olive font-medium">Phone</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.28em] text-forest-deep font-medium">Phone</dt>
                   <dd className="font-display mt-1 text-base sm:text-lg text-forest">
                     <a href="tel:+12012643506" className="hover:text-terracotta transition-colors whitespace-nowrap">
                       201 264-3506
@@ -89,7 +89,7 @@ export default function ContactSection() {
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.28em] text-olive font-medium">Email</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.28em] text-forest-deep font-medium">Email</dt>
                   <dd className="font-display mt-1 text-base sm:text-lg text-forest">
                     <ProtectedEmail
                       className="hover:text-terracotta transition-colors whitespace-nowrap inline-block"
@@ -149,7 +149,7 @@ export default function ContactSection() {
                 </div>
 
                 <div className="mt-3 pt-2.5 border-t border-forest/10 flex flex-col gap-1.5">
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-olive font-semibold text-center sm:text-left">
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-forest-deep font-semibold text-center sm:text-left">
                     Follow us:
                   </span>
                   <div className="flex items-center gap-2 flex-wrap sm:flex-nowrap justify-center sm:justify-start">

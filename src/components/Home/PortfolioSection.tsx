@@ -49,8 +49,8 @@ export default function PortfolioSection() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-8">
         <header className="mb-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
-          <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-forest sm:text-olive">
-            <span className="inline-block h-px w-10 bg-forest/60 sm:bg-olive/60" />
+          <div className="col-span-12 flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-forest-deep">
+            <span className="inline-block h-px w-10 bg-forest-deep/60" />
             Selected Work
           </div>
 
